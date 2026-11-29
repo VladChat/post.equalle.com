@@ -1,8 +1,8 @@
 {
   "version": 1,
   "rotation": {
-    "manifest_index": 4,
-    "last_day": "2026-11-27"
+    "manifest_index": 0,
+    "last_day": "2026-11-29"
   },
   "items": {
     "https://github.com/VladChat/video/releases/download/Drywall/drywall_seams_still_showing-120_grit_for_sanding_joint_compound-drywall-001.mp4": {
@@ -2594,6 +2594,20 @@
       "pin_id": "839428818093794258",
       "media_id": "4071476763070734464",
       "cover_image_url": "https://i.pinimg.com/1200x/1f/90/cc/1f90cca7079cf0af09da17b81178d2dc.jpg"
+    },
+    "https://github.com/VladChat/video/releases/download/Drywall/tool_marks_left_in_drywall_mud-120_grit_for_removing_tool_marks-drywall-038.mp4": {
+      "video_url": "https://github.com/VladChat/video/releases/download/Drywall/tool_marks_left_in_drywall_mud-120_grit_for_removing_tool_marks-drywall-038.mp4",
+      "filename": "tool_marks_left_in_drywall_mud-120_grit_for_removing_tool_marks-drywall-038.mp4",
+      "manifest": "drywall.json",
+      "board_id": "839428886736049941",
+      "destination_url": "https://www.amazon.com/gp/product/B07QD2GTY4",
+      "title": "Tool Marks Left in Drywall Mud? Remove Tool Marks With 120 Grit",
+      "result": "success",
+      "attempts": 1,
+      "last_ts_utc": "2026-11-29T09:23:43+00:00",
+      "pin_id": "839428818093825266",
+      "media_id": "4077271876510152512",
+      "cover_image_url": "https://i.pinimg.com/1200x/c8/90/72/c890728d2454f27e3bc26be669bca674.jpg"
     }
   },
   "runs": [
@@ -4445,6 +4459,16 @@
       "result": "success",
       "pin_id": "839428818093794258",
       "media_id": "4071476763070734464",
+      "error": null
+    },
+    {
+      "ts_utc": "2026-11-29T09:23:43+00:00",
+      "video_url": "https://github.com/VladChat/video/releases/download/Drywall/tool_marks_left_in_drywall_mud-120_grit_for_removing_tool_marks-drywall-038.mp4",
+      "filename": "tool_marks_left_in_drywall_mud-120_grit_for_removing_tool_marks-drywall-038.mp4",
+      "manifest": "drywall.json",
+      "result": "success",
+      "pin_id": "839428818093825266",
+      "media_id": "4077271876510152512",
       "error": null
     }
   ]
