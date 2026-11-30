@@ -1,8 +1,8 @@
 {
   "version": 1,
   "rotation": {
-    "manifest_index": 3,
-    "last_day": "2026-11-27"
+    "manifest_index": 4,
+    "last_day": "2026-11-30"
   },
   "items": {
     "https://github.com/VladChat/video/releases/download/Drywall/drywall_seams_still_showing-120_grit_for_sanding_joint_compound-drywall-001.mp4": {
@@ -3926,6 +3926,17 @@
       "comment_status": "commented",
       "comment_id": "1334287452133262_1593645755782728",
       "commented_ts_utc": "2026-11-27T13:39:10Z"
+    },
+    "https://github.com/VladChat/video/releases/download/Plastic/deep_scratches_in_plastic-180-220_grit_for_scratch_reduction-plastic-038.mp4": {
+      "video_url": "https://github.com/VladChat/video/releases/download/Plastic/deep_scratches_in_plastic-180-220_grit_for_scratch_reduction-plastic-038.mp4",
+      "filename": "deep_scratches_in_plastic-180-220_grit_for_scratch_reduction-plastic-038.mp4",
+      "manifest": "plastic.json",
+      "title": "Deep Scratches In Plastic? Start 180 Then 220 Grit",
+      "description": "For deep scratches in plastic, start with 180 grit to reduce scratch depth, then switch to 220 grit to refine the surface before finishing. Keep strokes even and wipe clean between steps to track progress. Sandpaper eQualle",
+      "result": "success",
+      "attempts": 1,
+      "last_ts_utc": "2026-11-30T13:16:07Z",
+      "video_id": "30155212654081855"
     }
   },
   "runs": [
@@ -5637,6 +5648,15 @@
       "manifest": "metal.json",
       "result": "success",
       "video_id": "1334287452133262",
+      "error": null
+    },
+    {
+      "ts_utc": "2026-11-30T13:16:07Z",
+      "video_url": "https://github.com/VladChat/video/releases/download/Plastic/deep_scratches_in_plastic-180-220_grit_for_scratch_reduction-plastic-038.mp4",
+      "filename": "deep_scratches_in_plastic-180-220_grit_for_scratch_reduction-plastic-038.mp4",
+      "manifest": "plastic.json",
+      "result": "success",
+      "video_id": "30155212654081855",
       "error": null
     }
   ],
