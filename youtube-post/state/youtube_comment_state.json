@@ -2178,12 +2178,13 @@
       "verify_after_ts": 1790436588.9275305
     },
     "eQjOAThgGiM": {
-      "comment_status": "commented_unverified",
+      "comment_status": "commented",
       "comment_id": "Ugwl4aXEbwuJ7R7qh354AaABAg",
       "comment_text": "On plastic or resin surface, keep the sheet moving and avoid heat buildup—heat can smear and clog the abrasive. Are you sanding dry or doing a controlled wet sand?",
       "comment_attempts": 1,
       "commented_ts": "2026-09-27T15:40:56Z",
-      "verify_after_ts": 1790525456.8446512
+      "verify_after_ts": 1790525456.8446512,
+      "comment_verified_ts": "2026-11-30T11:25:07Z"
     },
     "D3H2RmxBl3o": {
       "comment_status": "commented",
