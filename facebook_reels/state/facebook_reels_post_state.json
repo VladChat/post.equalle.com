@@ -3936,7 +3936,17 @@
       "result": "success",
       "attempts": 1,
       "last_ts_utc": "2026-11-30T13:16:07Z",
-      "video_id": "30155212654081855"
+      "video_id": "30155212654081855",
+      "comment_plan": {
+        "decision": "comment",
+        "template_idx": 14
+      },
+      "comment_attempts": 1,
+      "comment_last_try_ts_utc": "2026-11-30T13:35:28Z",
+      "comment_text": "If the surface heats up, slow down and lighten pressure. Are you sanding by hand or with a tool?",
+      "comment_status": "commented",
+      "comment_id": "30155212654081855_1478873141051543",
+      "commented_ts_utc": "2026-11-30T13:35:34Z"
     }
   },
   "runs": [
@@ -7208,6 +7218,15 @@
       "result": "commented",
       "comment_id": "1334287452133262_1593645755782728",
       "template_idx": 9
+    },
+    {
+      "ts_utc": "2026-11-30T13:35:34Z",
+      "video_id": "30155212654081855",
+      "video_url": "https://github.com/VladChat/video/releases/download/Plastic/deep_scratches_in_plastic-180-220_grit_for_scratch_reduction-plastic-038.mp4",
+      "manifest": "plastic.json",
+      "result": "commented",
+      "comment_id": "30155212654081855_1478873141051543",
+      "template_idx": 14
     }
   ]
 }
