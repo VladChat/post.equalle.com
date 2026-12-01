@@ -1,12 +1,15 @@
 {
-  "post_id": "325670187920349_1611433857664761",
+  "post_id": "325670187920349_1616918273782986",
   "product": {
     "source": "equalle",
-    "url": "https://equalle.com/products/sandpaper-9-x-11-grit-500-10-sheets",
-    "grit": 500,
+    "url": "https://equalle.com/products/600-grit-sandpaper-sheets-10-pack-9x11-in-wet-or-dry-use",
+    "grit": 600,
     "pack": 10,
-    "anchor": "500 Grit (Fine)",
-    "grit_description": "Soft-action abrasive for micro-smoothing metal, resin, or primer coatings where precision and uniformity are key.",
-    "contexts": []
+    "anchor": "600 Grit (Fine)",
+    "grit_description": "Professional-grade finishing grit tailored for precision work on primer layers, clear coats, or high-detail restoration.",
+    "contexts": [
+      "metal",
+      "finishing"
+    ]
   }
 }
