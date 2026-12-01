@@ -6353,7 +6353,17 @@
         "id": "18139107715741317",
         "status": "Finished: Media has been uploaded and it is ready to be published.",
         "status_code": "FINISHED"
-      }
+      },
+      "comment_plan": {
+        "decision": "comment",
+        "template_idx": 1
+      },
+      "comment_attempts": 1,
+      "comment_last_try_ts_utc": "2026-12-01T13:44:37Z",
+      "comment_text": "If the scratch pattern looks uneven, do a few crosshatch passes and re-check. Sanding wet or dry?",
+      "comment_status": "commented",
+      "comment_id": "17909030379606953",
+      "commented_ts_utc": "2026-12-01T13:44:39Z"
     }
   },
   "runs": [
@@ -9931,6 +9941,15 @@
       "result": "commented",
       "comment_id": "17917155324575018",
       "template_idx": 19
+    },
+    {
+      "ts_utc": "2026-12-01T13:44:39Z",
+      "media_id": "18155969212548524",
+      "video_url": "https://github.com/VladChat/video/releases/download/wood/Uneven_Spot_Wont_Blend-180_Grit_for_Blending_Wood_Surface-wood-039.mp4",
+      "manifest": "wood.json",
+      "result": "commented",
+      "comment_id": "17909030379606953",
+      "template_idx": 1
     }
   ]
 }
