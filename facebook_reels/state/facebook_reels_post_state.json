@@ -3957,7 +3957,17 @@
       "result": "success",
       "attempts": 1,
       "last_ts_utc": "2026-12-02T13:19:14Z",
-      "video_id": "2031472904210878"
+      "video_id": "2031472904210878",
+      "comment_plan": {
+        "decision": "comment",
+        "template_idx": 4
+      },
+      "comment_attempts": 1,
+      "comment_last_try_ts_utc": "2026-12-02T13:44:09Z",
+      "comment_text": "If the paper starts loading up, wipe/rinse it and keep going—clean cuts cleaner. Does it clog on your surface?",
+      "comment_status": "commented",
+      "comment_id": "2031472904210878_3609650389212974",
+      "commented_ts_utc": "2026-12-02T13:44:14Z"
     }
   },
   "runs": [
@@ -7247,6 +7257,15 @@
       "result": "commented",
       "comment_id": "30155212654081855_1478873141051543",
       "template_idx": 14
+    },
+    {
+      "ts_utc": "2026-12-02T13:44:14Z",
+      "video_id": "2031472904210878",
+      "video_url": "https://github.com/VladChat/video/releases/download/Drywall/drywall_patch_looks_bumpy-150_grit_for_leveling_patch_area-drywall-040.mp4",
+      "manifest": "drywall.json",
+      "result": "commented",
+      "comment_id": "2031472904210878_3609650389212974",
+      "template_idx": 4
     }
   ]
 }
