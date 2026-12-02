@@ -1,8 +1,8 @@
 {
   "version": 1,
   "rotation": {
-    "manifest_index": 4,
-    "last_day": "2026-11-30"
+    "manifest_index": 0,
+    "last_day": "2026-12-02"
   },
   "items": {
     "https://github.com/VladChat/video/releases/download/Drywall/drywall_seams_still_showing-120_grit_for_sanding_joint_compound-drywall-001.mp4": {
@@ -3947,6 +3947,17 @@
       "comment_status": "commented",
       "comment_id": "30155212654081855_1478873141051543",
       "commented_ts_utc": "2026-11-30T13:35:34Z"
+    },
+    "https://github.com/VladChat/video/releases/download/Drywall/drywall_patch_looks_bumpy-150_grit_for_leveling_patch_area-drywall-040.mp4": {
+      "video_url": "https://github.com/VladChat/video/releases/download/Drywall/drywall_patch_looks_bumpy-150_grit_for_leveling_patch_area-drywall-040.mp4",
+      "filename": "drywall_patch_looks_bumpy-150_grit_for_leveling_patch_area-drywall-040.mp4",
+      "manifest": "drywall.json",
+      "title": "Drywall Patch Looks Bumpy? Level the Patch Area With 150 Grit",
+      "description": "If a patch looks bumpy, sand lightly with 150 grit to level high spots and feather the edges before primer and paint. Sandpaper eQualle",
+      "result": "success",
+      "attempts": 1,
+      "last_ts_utc": "2026-12-02T13:19:14Z",
+      "video_id": "2031472904210878"
     }
   },
   "runs": [
@@ -5667,6 +5678,15 @@
       "manifest": "plastic.json",
       "result": "success",
       "video_id": "30155212654081855",
+      "error": null
+    },
+    {
+      "ts_utc": "2026-12-02T13:19:14Z",
+      "video_url": "https://github.com/VladChat/video/releases/download/Drywall/drywall_patch_looks_bumpy-150_grit_for_leveling_patch_area-drywall-040.mp4",
+      "filename": "drywall_patch_looks_bumpy-150_grit_for_leveling_patch_area-drywall-040.mp4",
+      "manifest": "drywall.json",
+      "result": "success",
+      "video_id": "2031472904210878",
       "error": null
     }
   ],
