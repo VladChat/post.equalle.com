@@ -6387,7 +6387,17 @@
         "id": "18139268956741317",
         "status": "Finished: Media has been uploaded and it is ready to be published.",
         "status_code": "FINISHED"
-      }
+      },
+      "comment_plan": {
+        "decision": "comment",
+        "template_idx": 0
+      },
+      "comment_attempts": 1,
+      "comment_last_try_ts_utc": "2026-12-03T13:51:44Z",
+      "comment_text": "Light pressure with 1500–2000 grit usually blends faster than pushing hard. What are you sanding today?",
+      "comment_status": "commented",
+      "comment_id": "18169312102427261",
+      "commented_ts_utc": "2026-12-03T13:51:47Z"
     }
   },
   "runs": [
@@ -9985,6 +9995,15 @@
       "result": "commented",
       "comment_id": "17909030379606953",
       "template_idx": 1
+    },
+    {
+      "ts_utc": "2026-12-03T13:51:47Z",
+      "media_id": "18123697712096213",
+      "video_url": "https://github.com/VladChat/video/releases/download/Wet/headlight_surface_looks_patchy-1500-2000_grit_wet_sanding_lenses-wet-039.mp4",
+      "manifest": "wet.json",
+      "result": "commented",
+      "comment_id": "18169312102427261",
+      "template_idx": 0
     }
   ]
 }
