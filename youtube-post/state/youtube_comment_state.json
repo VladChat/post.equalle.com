@@ -2154,12 +2154,13 @@
       "verify_after_ts": 1790179085.75788
     },
     "0R6SqULt5cI": {
-      "comment_status": "commented_unverified",
+      "comment_status": "commented",
       "comment_id": "UgxJ3-for5srwuM6c294AaABAg",
       "comment_text": "If you’re getting random deep lines, the sheet may be loaded, folded, or contaminated—swap to a fresh 9x11 sheet and keep strokes light. Are you using fresh sheets?",
       "comment_attempts": 1,
       "commented_ts": "2026-09-24T15:50:37Z",
-      "verify_after_ts": 1790266837.6358845
+      "verify_after_ts": 1790266837.6358845,
+      "comment_verified_ts": "2026-12-03T11:29:56Z"
     },
     "BHmLBKJMSMI": {
       "comment_status": "commented",
