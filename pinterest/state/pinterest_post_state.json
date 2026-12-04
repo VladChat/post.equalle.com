@@ -1,8 +1,8 @@
 {
   "version": 1,
   "rotation": {
-    "manifest_index": 1,
-    "last_day": "2026-12-02"
+    "manifest_index": 2,
+    "last_day": "2026-12-04"
   },
   "items": {
     "https://github.com/VladChat/video/releases/download/Drywall/drywall_seams_still_showing-120_grit_for_sanding_joint_compound-drywall-001.mp4": {
@@ -2622,6 +2622,20 @@
       "pin_id": "839428818093877238",
       "media_id": "4085985969982013824",
       "cover_image_url": "https://i.pinimg.com/1200x/cc/2a/f7/cc2af72a670a6f6054b1b0030fce1527.jpg"
+    },
+    "https://github.com/VladChat/video/releases/download/Wet/old_oxidation_on_headlights-800_grit_wet_sand_for_oxidation_removal-wet-038.mp4": {
+      "video_url": "https://github.com/VladChat/video/releases/download/Wet/old_oxidation_on_headlights-800_grit_wet_sand_for_oxidation_removal-wet-038.mp4",
+      "filename": "old_oxidation_on_headlights-800_grit_wet_sand_for_oxidation_removal-wet-038.mp4",
+      "manifest": "wet.json",
+      "board_id": "839428886736049945",
+      "destination_url": "https://www.amazon.com/gp/product/B07RLWGZ85",
+      "title": "Old Oxidation On Headlights? 800 Grit Wet Sand Removal Step",
+      "result": "success",
+      "attempts": 1,
+      "last_ts_utc": "2026-12-04T09:29:54+00:00",
+      "pin_id": "839428818093910121",
+      "media_id": "4091772096505574208",
+      "cover_image_url": "https://i.pinimg.com/1200x/e6/27/f6/e627f613f9117756e59aa1a7b0eb74f6.jpg"
     }
   },
   "runs": [
@@ -4493,6 +4507,16 @@
       "result": "success",
       "pin_id": "839428818093877238",
       "media_id": "4085985969982013824",
+      "error": null
+    },
+    {
+      "ts_utc": "2026-12-04T09:29:54+00:00",
+      "video_url": "https://github.com/VladChat/video/releases/download/Wet/old_oxidation_on_headlights-800_grit_wet_sand_for_oxidation_removal-wet-038.mp4",
+      "filename": "old_oxidation_on_headlights-800_grit_wet_sand_for_oxidation_removal-wet-038.mp4",
+      "manifest": "wet.json",
+      "result": "success",
+      "pin_id": "839428818093910121",
+      "media_id": "4091772096505574208",
       "error": null
     }
   ]
