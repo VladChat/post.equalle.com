@@ -6421,7 +6421,17 @@
         "id": "18139419589741317",
         "status": "Finished: Media has been uploaded and it is ready to be published.",
         "status_code": "FINISHED"
-      }
+      },
+      "comment_plan": {
+        "decision": "comment",
+        "template_idx": 15
+      },
+      "comment_attempts": 1,
+      "comment_last_try_ts_utc": "2026-12-05T13:55:32Z",
+      "comment_text": "A quick mist/wipe (for wet sanding) can show high spots fast. Are you using water or a lubricant?",
+      "comment_status": "commented",
+      "comment_id": "17958855702035096",
+      "commented_ts_utc": "2026-12-05T13:55:34Z"
     }
   },
   "runs": [
@@ -10039,6 +10049,15 @@
       "result": "commented",
       "comment_id": "18169312102427261",
       "template_idx": 0
+    },
+    {
+      "ts_utc": "2026-12-05T13:55:34Z",
+      "media_id": "17929331964205912",
+      "video_url": "https://github.com/VladChat/video/releases/download/metal/metal_feels_uneven_after_grinding-150_grit_for_leveling_metal_surface-metal-038.mp4",
+      "manifest": "metal.json",
+      "result": "commented",
+      "comment_id": "17958855702035096",
+      "template_idx": 15
     }
   ]
 }
