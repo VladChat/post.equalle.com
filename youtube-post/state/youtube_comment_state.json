@@ -2130,12 +2130,13 @@
       "verify_after_ts": 1789917217.1205082
     },
     "hU9t3Y83Rsg": {
-      "comment_status": "commented_unverified",
+      "comment_status": "commented",
       "comment_id": "UgxPLYrSQU9SLvBokYh4AaABAg",
       "comment_text": "Between coats of paint or clear coat on surface, use a light touch and stop as soon as the surface feels even—over-sanding can cut through edges. Which coat are you on?",
       "comment_attempts": 1,
       "commented_ts": "2026-09-21T17:06:26Z",
-      "verify_after_ts": 1790012186.234715
+      "verify_after_ts": 1790012186.234715,
+      "comment_verified_ts": "2026-12-06T11:23:25Z"
     },
     "7wZpBGNWw0I": {
       "comment_status": "commented",
