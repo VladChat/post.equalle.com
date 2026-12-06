@@ -1,8 +1,8 @@
 {
   "version": 1,
   "rotation": {
-    "manifest_index": 2,
-    "last_day": "2026-12-04"
+    "manifest_index": 3,
+    "last_day": "2026-12-06"
   },
   "items": {
     "https://github.com/VladChat/video/releases/download/Drywall/drywall_seams_still_showing-120_grit_for_sanding_joint_compound-drywall-001.mp4": {
@@ -2636,6 +2636,20 @@
       "pin_id": "839428818093910121",
       "media_id": "4091772096505574208",
       "cover_image_url": "https://i.pinimg.com/1200x/e6/27/f6/e627f613f9117756e59aa1a7b0eb74f6.jpg"
+    },
+    "https://github.com/VladChat/video/releases/download/metal/weld_area_feels_too_rough-120_grit_for_smoothing_welded_metal-metal-037.mp4": {
+      "video_url": "https://github.com/VladChat/video/releases/download/metal/weld_area_feels_too_rough-120_grit_for_smoothing_welded_metal-metal-037.mp4",
+      "filename": "weld_area_feels_too_rough-120_grit_for_smoothing_welded_metal-metal-037.mp4",
+      "manifest": "metal.json",
+      "board_id": "839428886736049947",
+      "destination_url": "https://equalle.com/products/sandpaper-9-x-11-grit-120-10-sheets",
+      "title": "Smooth a Rough Weld Area on Metal With 120 Grit Sandpaper",
+      "result": "success",
+      "attempts": 1,
+      "last_ts_utc": "2026-12-06T09:25:43+00:00",
+      "pin_id": "839428818093939583",
+      "media_id": "4097566442822994368",
+      "cover_image_url": "https://i.pinimg.com/1200x/6c/1c/f7/6c1cf7d383d3e0d4ef9094010c562670.jpg"
     }
   },
   "runs": [
@@ -4517,6 +4531,16 @@
       "result": "success",
       "pin_id": "839428818093910121",
       "media_id": "4091772096505574208",
+      "error": null
+    },
+    {
+      "ts_utc": "2026-12-06T09:25:43+00:00",
+      "video_url": "https://github.com/VladChat/video/releases/download/metal/weld_area_feels_too_rough-120_grit_for_smoothing_welded_metal-metal-037.mp4",
+      "filename": "weld_area_feels_too_rough-120_grit_for_smoothing_welded_metal-metal-037.mp4",
+      "manifest": "metal.json",
+      "result": "success",
+      "pin_id": "839428818093939583",
+      "media_id": "4097566442822994368",
       "error": null
     }
   ]
