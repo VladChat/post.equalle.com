@@ -1,8 +1,8 @@
 {
   "version": 1,
   "rotation": {
-    "manifest_index": 1,
-    "last_day": "2026-12-04"
+    "manifest_index": 2,
+    "last_day": "2026-12-07"
   },
   "items": {
     "https://github.com/VladChat/video/releases/download/Drywall/drywall_seams_still_showing-120_grit_for_sanding_joint_compound-drywall-001.mp4": {
@@ -3989,6 +3989,17 @@
       "comment_status": "commented",
       "comment_id": "1800699791041565_1183900397324575",
       "commented_ts_utc": "2026-12-04T13:36:18Z"
+    },
+    "https://github.com/VladChat/video/releases/download/Wet/headlight_surface_looks_patchy-1500-2000_grit_wet_sanding_lenses-wet-039.mp4": {
+      "video_url": "https://github.com/VladChat/video/releases/download/Wet/headlight_surface_looks_patchy-1500-2000_grit_wet_sanding_lenses-wet-039.mp4",
+      "filename": "headlight_surface_looks_patchy-1500-2000_grit_wet_sanding_lenses-wet-039.mp4",
+      "manifest": "wet.json",
+      "title": "Headlight Surface Patchy? Wet Sand 1500 To 2000 Grit",
+      "description": "Headlight surface looks patchy? Wet sand with 1500 grit to even the haze, then switch to 2000 grit to refine before polishing. Keep the lens wet, use light pressure, sand in even passes, and wipe often to check uniform clarity. Wet or dry use. — eQualle",
+      "result": "success",
+      "attempts": 1,
+      "last_ts_utc": "2026-12-07T13:16:05Z",
+      "video_id": "2066707570685354"
     }
   },
   "runs": [
@@ -5727,6 +5738,15 @@
       "manifest": "wood.json",
       "result": "success",
       "video_id": "1800699791041565",
+      "error": null
+    },
+    {
+      "ts_utc": "2026-12-07T13:16:05Z",
+      "video_url": "https://github.com/VladChat/video/releases/download/Wet/headlight_surface_looks_patchy-1500-2000_grit_wet_sanding_lenses-wet-039.mp4",
+      "filename": "headlight_surface_looks_patchy-1500-2000_grit_wet_sanding_lenses-wet-039.mp4",
+      "manifest": "wet.json",
+      "result": "success",
+      "video_id": "2066707570685354",
       "error": null
     }
   ],
