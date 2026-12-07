@@ -3999,7 +3999,17 @@
       "result": "success",
       "attempts": 1,
       "last_ts_utc": "2026-12-07T13:16:05Z",
-      "video_id": "2066707570685354"
+      "video_id": "2066707570685354",
+      "comment_plan": {
+        "decision": "comment",
+        "template_idx": 12
+      },
+      "comment_attempts": 1,
+      "comment_last_try_ts_utc": "2026-12-07T13:48:12Z",
+      "comment_text": "If you’re between coats, a gentle scuff is enough—don’t cut through. What coating are you using?",
+      "comment_status": "commented",
+      "comment_id": "2066707570685354_1940026583660294",
+      "commented_ts_utc": "2026-12-07T13:48:17Z"
     }
   },
   "runs": [
@@ -7325,6 +7335,15 @@
       "result": "commented",
       "comment_id": "1800699791041565_1183900397324575",
       "template_idx": 3
+    },
+    {
+      "ts_utc": "2026-12-07T13:48:17Z",
+      "video_id": "2066707570685354",
+      "video_url": "https://github.com/VladChat/video/releases/download/Wet/headlight_surface_looks_patchy-1500-2000_grit_wet_sanding_lenses-wet-039.mp4",
+      "manifest": "wet.json",
+      "result": "commented",
+      "comment_id": "2066707570685354_1940026583660294",
+      "template_idx": 12
     }
   ]
 }
