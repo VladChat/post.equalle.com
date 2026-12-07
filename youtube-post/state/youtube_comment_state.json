@@ -2122,12 +2122,13 @@
       "verify_after_ts": 1789830033.0971973
     },
     "z9ROPYLtvis": {
-      "comment_status": "commented_unverified",
+      "comment_status": "commented",
       "comment_id": "Ugyyvrj6tRq25hjgTAh4AaABAg",
       "comment_text": "For paint prep on surface, sand just until the sheen turns uniformly dull—no shiny islands left behind. Are you prepping for primer, repaint, or touch-up?",
       "comment_attempts": 1,
       "commented_ts": "2026-09-20T14:43:37Z",
-      "verify_after_ts": 1789917217.1205082
+      "verify_after_ts": 1789917217.1205082,
+      "comment_verified_ts": "2026-12-07T11:24:35Z"
     },
     "hU9t3Y83Rsg": {
       "comment_status": "commented",
