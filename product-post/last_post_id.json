@@ -1,15 +1,14 @@
 {
-  "post_id": "325670187920349_1619074506900696",
+  "post_id": "325670187920349_1625225226285624",
   "product": {
     "source": "equalle",
-    "url": "https://equalle.com/products/800-grit-sandpaper-sheets-10-pack-9x11-in-wet-or-dry-use",
-    "grit": 800,
+    "url": "https://equalle.com/products/1000-grit-sandpaper-sheets-10-pack-9x11-in-wet-or-dry-use",
+    "grit": 1000,
     "pack": 10,
-    "anchor": "800 Grit (Ultra-Fine)",
-    "grit_description": "Smooth-polish abrasive for refining gloss layers on clear coat, resin, or composite surfaces before final buffing.",
+    "anchor": "1000 Grit (Ultra-Fine)",
+    "grit_description": "Gentle polishing grit that removes swirl marks and fine scratches on automotive or resin finishes.",
     "contexts": [
-      "auto",
-      "finishing"
+      "polishing"
     ]
   }
 }
