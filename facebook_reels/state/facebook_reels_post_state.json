@@ -4020,7 +4020,17 @@
       "result": "success",
       "attempts": 1,
       "last_ts_utc": "2026-12-09T13:17:50Z",
-      "video_id": "1136119959189164"
+      "video_id": "1136119959189164",
+      "comment_plan": {
+        "decision": "comment",
+        "template_idx": 6
+      },
+      "comment_attempts": 1,
+      "comment_last_try_ts_utc": "2026-12-09T14:21:41Z",
+      "comment_text": "Small circles help blend; straight passes help level. Are you going for a smooth finish or just prep?",
+      "comment_status": "commented",
+      "comment_id": "1136119959189164_2385320615554967",
+      "commented_ts_utc": "2026-12-09T14:21:46Z"
     }
   },
   "runs": [
@@ -7364,6 +7374,15 @@
       "result": "commented",
       "comment_id": "2066707570685354_1940026583660294",
       "template_idx": 12
+    },
+    {
+      "ts_utc": "2026-12-09T14:21:46Z",
+      "video_id": "1136119959189164",
+      "video_url": "https://github.com/VladChat/video/releases/download/metal/paint_not_sticking_to_metal-180_grit_for_proper_metal_prep-metal-039.mp4",
+      "manifest": "metal.json",
+      "result": "commented",
+      "comment_id": "1136119959189164_2385320615554967",
+      "template_idx": 6
     }
   ]
 }
