@@ -1,8 +1,8 @@
 {
   "version": 1,
   "rotation": {
-    "manifest_index": 2,
-    "last_day": "2026-12-07"
+    "manifest_index": 3,
+    "last_day": "2026-12-09"
   },
   "items": {
     "https://github.com/VladChat/video/releases/download/Drywall/drywall_seams_still_showing-120_grit_for_sanding_joint_compound-drywall-001.mp4": {
@@ -4010,6 +4010,17 @@
       "comment_status": "commented",
       "comment_id": "2066707570685354_1940026583660294",
       "commented_ts_utc": "2026-12-07T13:48:17Z"
+    },
+    "https://github.com/VladChat/video/releases/download/metal/paint_not_sticking_to_metal-180_grit_for_proper_metal_prep-metal-039.mp4": {
+      "video_url": "https://github.com/VladChat/video/releases/download/metal/paint_not_sticking_to_metal-180_grit_for_proper_metal_prep-metal-039.mp4",
+      "filename": "paint_not_sticking_to_metal-180_grit_for_proper_metal_prep-metal-039.mp4",
+      "manifest": "metal.json",
+      "title": "Paint Not Sticking to Metal? Scuff Prep With 180 Grit",
+      "description": "Paint not sticking to metal is often an adhesion issue. Use 180 grit to scuff the surface evenly and create a consistent profile for primer. Degrease and remove dust before painting.",
+      "result": "success",
+      "attempts": 1,
+      "last_ts_utc": "2026-12-09T13:17:50Z",
+      "video_id": "1136119959189164"
     }
   },
   "runs": [
@@ -5757,6 +5768,15 @@
       "manifest": "wet.json",
       "result": "success",
       "video_id": "2066707570685354",
+      "error": null
+    },
+    {
+      "ts_utc": "2026-12-09T13:17:50Z",
+      "video_url": "https://github.com/VladChat/video/releases/download/metal/paint_not_sticking_to_metal-180_grit_for_proper_metal_prep-metal-039.mp4",
+      "filename": "paint_not_sticking_to_metal-180_grit_for_proper_metal_prep-metal-039.mp4",
+      "manifest": "metal.json",
+      "result": "success",
+      "video_id": "1136119959189164",
       "error": null
     }
   ],
