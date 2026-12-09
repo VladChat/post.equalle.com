@@ -1,8 +1,8 @@
 {
   "version": 1,
   "rotation": {
-    "manifest_index": 4,
-    "last_day": "2026-12-07"
+    "manifest_index": 0,
+    "last_day": "2026-12-09"
   },
   "items": {
     "https://github.com/VladChat/video/releases/download/Drywall/drywall_seams_still_showing-120_grit_for_sanding_joint_compound-drywall-001.mp4": {
@@ -2664,6 +2664,20 @@
       "pin_id": "839428818093956035",
       "media_id": "4100474916226970368",
       "cover_image_url": "https://i.pinimg.com/1200x/1a/32/01/1a3201b1f5faf043dca5fd2f20a0537b.jpg"
+    },
+    "https://github.com/VladChat/video/releases/download/Drywall/scratches_visible_on_drywall-150_grit_for_smoothing_wall_scratches-drywall-039.mp4": {
+      "video_url": "https://github.com/VladChat/video/releases/download/Drywall/scratches_visible_on_drywall-150_grit_for_smoothing_wall_scratches-drywall-039.mp4",
+      "filename": "scratches_visible_on_drywall-150_grit_for_smoothing_wall_scratches-drywall-039.mp4",
+      "manifest": "drywall.json",
+      "board_id": "839428886736049941",
+      "destination_url": "https://equalle.com/products/sandpaper-100-sheets-grit-150",
+      "title": "Scratches Visible on Drywall? Smooth Wall Scratches With 150 Grit",
+      "result": "success",
+      "attempts": 1,
+      "last_ts_utc": "2026-12-09T09:31:22+00:00",
+      "pin_id": "839428818093989316",
+      "media_id": "4106276460137869440",
+      "cover_image_url": "https://i.pinimg.com/1200x/7d/fb/67/7dfb6701da2a9b7d06b65e0d6ed4672b.jpg"
     }
   },
   "runs": [
@@ -4565,6 +4579,16 @@
       "result": "success",
       "pin_id": "839428818093956035",
       "media_id": "4100474916226970368",
+      "error": null
+    },
+    {
+      "ts_utc": "2026-12-09T09:31:22+00:00",
+      "video_url": "https://github.com/VladChat/video/releases/download/Drywall/scratches_visible_on_drywall-150_grit_for_smoothing_wall_scratches-drywall-039.mp4",
+      "filename": "scratches_visible_on_drywall-150_grit_for_smoothing_wall_scratches-drywall-039.mp4",
+      "manifest": "drywall.json",
+      "result": "success",
+      "pin_id": "839428818093989316",
+      "media_id": "4106276460137869440",
       "error": null
     }
   ]
