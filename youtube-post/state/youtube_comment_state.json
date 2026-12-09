@@ -2106,12 +2106,13 @@
       "verify_after_ts": 1789661041.8396406
     },
     "19bOubiCtuM": {
-      "comment_status": "commented_unverified",
+      "comment_status": "commented",
       "comment_id": "UgzBVwkRA5s9gmDcwiF4AaABAg",
       "comment_text": "Light pressure with this grit usually blends faster than pushing hard—let the Silicon Carbide abrasive do the cutting. Are you sanding wood, metal, drywall, or paint today?",
       "comment_attempts": 1,
       "commented_ts": "2026-09-18T15:02:02Z",
-      "verify_after_ts": 1789745522.5272977
+      "verify_after_ts": 1789745522.5272977,
+      "comment_verified_ts": "2026-12-09T11:27:43Z"
     },
     "sfx19h0nHZg": {
       "comment_status": "commented",
