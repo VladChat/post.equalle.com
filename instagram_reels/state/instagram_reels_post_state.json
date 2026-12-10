@@ -6489,7 +6489,17 @@
         "id": "18139821061741317",
         "status": "Finished: Media has been uploaded and it is ready to be published.",
         "status_code": "FINISHED"
-      }
+      },
+      "comment_plan": {
+        "decision": "comment",
+        "template_idx": 6
+      },
+      "comment_attempts": 1,
+      "comment_last_try_ts_utc": "2026-12-10T14:09:57Z",
+      "comment_text": "Small circles help blend; straight passes help level. Are you going for a smooth finish or just prep?",
+      "comment_status": "commented",
+      "comment_id": "18152324959574798",
+      "commented_ts_utc": "2026-12-10T14:09:59Z"
     }
   },
   "runs": [
@@ -10147,6 +10157,15 @@
       "result": "commented",
       "comment_id": "18214230598369807",
       "template_idx": 9
+    },
+    {
+      "ts_utc": "2026-12-10T14:09:59Z",
+      "media_id": "18114843566221601",
+      "video_url": "https://github.com/VladChat/video/releases/download/Drywall/scratches_visible_on_drywall-150_grit_for_smoothing_wall_scratches-drywall-039.mp4",
+      "manifest": "drywall.json",
+      "result": "commented",
+      "comment_id": "18152324959574798",
+      "template_idx": 6
     }
   ]
 }
