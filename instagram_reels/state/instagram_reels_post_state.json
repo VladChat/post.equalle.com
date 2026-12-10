@@ -1,8 +1,8 @@
 {
   "version": 1,
   "rotation": {
-    "manifest_index": 4,
-    "last_day": "2026-12-08"
+    "manifest_index": 0,
+    "last_day": "2026-12-10"
   },
   "items": {
     "https://github.com/VladChat/video/releases/download/wood/Paint_Peeling_on_Wood-180_Grit_for_Wood_Paint_Prep-wood-001.mp4": {
@@ -6466,6 +6466,30 @@
       "comment_status": "commented",
       "comment_id": "18214230598369807",
       "commented_ts_utc": "2026-12-08T13:36:54Z"
+    },
+    "https://github.com/VladChat/video/releases/download/Drywall/scratches_visible_on_drywall-150_grit_for_smoothing_wall_scratches-drywall-039.mp4": {
+      "video_url": "https://github.com/VladChat/video/releases/download/Drywall/scratches_visible_on_drywall-150_grit_for_smoothing_wall_scratches-drywall-039.mp4",
+      "filename": "scratches_visible_on_drywall-150_grit_for_smoothing_wall_scratches-drywall-039.mp4",
+      "manifest": "drywall.json",
+      "title": "Scratches Visible on Drywall? Smooth Wall Scratches With 150 Grit",
+      "description": "If scratches show on the wall, sand lightly with 150 grit to smooth the area and blend edges before primer or paint. Sandpaper eQualle",
+      "caption": "Scratches Visible on Drywall? Smooth Wall Scratches With 150 Grit\n\nIf scratches show on the wall, sand lightly with 150 grit to smooth the area and blend edges before primer or paint. Sandpaper eQualle",
+      "result": "success",
+      "attempts": 1,
+      "last_ts_utc": "2026-12-10T13:16:49Z",
+      "mode": "binary",
+      "container_id": "18139821061741317",
+      "media_id": "18114843566221601",
+      "upload_url_used": "https://rupload.facebook.com/ig-api-upload/v27.0/18139821061741317",
+      "upload_resp": {
+        "success": true,
+        "message": "Upload Successful."
+      },
+      "container_status_last": {
+        "id": "18139821061741317",
+        "status": "Finished: Media has been uploaded and it is ready to be published.",
+        "status_code": "FINISHED"
+      }
     }
   },
   "runs": [
@@ -8579,6 +8603,17 @@
       "filename": "deep_scratches_in_plastic-180-220_grit_for_scratch_reduction-plastic-038.mp4",
       "container_id": "18139655722741317",
       "media_id": "18134168170839066",
+      "error": null
+    },
+    {
+      "ts_utc": "2026-12-10T13:16:49Z",
+      "result": "success",
+      "mode": "binary",
+      "manifest": "drywall.json",
+      "video_url": "https://github.com/VladChat/video/releases/download/Drywall/scratches_visible_on_drywall-150_grit_for_smoothing_wall_scratches-drywall-039.mp4",
+      "filename": "scratches_visible_on_drywall-150_grit_for_smoothing_wall_scratches-drywall-039.mp4",
+      "container_id": "18139821061741317",
+      "media_id": "18114843566221601",
       "error": null
     }
   ],
