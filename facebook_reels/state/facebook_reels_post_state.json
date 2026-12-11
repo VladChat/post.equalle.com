@@ -4041,7 +4041,17 @@
       "result": "success",
       "attempts": 1,
       "last_ts_utc": "2026-12-11T13:17:03Z",
-      "video_id": "1510710347139451"
+      "video_id": "1510710347139451",
+      "comment_plan": {
+        "decision": "comment",
+        "template_idx": 0
+      },
+      "comment_attempts": 1,
+      "comment_last_try_ts_utc": "2026-12-11T13:44:10Z",
+      "comment_text": "Light pressure with 320 grit usually blends faster than pushing hard. What are you sanding today?",
+      "comment_status": "commented",
+      "comment_id": "1510710347139451_2276541312924400",
+      "commented_ts_utc": "2026-12-11T13:44:15Z"
     }
   },
   "runs": [
@@ -7403,6 +7413,15 @@
       "result": "commented",
       "comment_id": "1136119959189164_2385320615554967",
       "template_idx": 6
+    },
+    {
+      "ts_utc": "2026-12-11T13:44:15Z",
+      "video_id": "1510710347139451",
+      "video_url": "https://github.com/VladChat/video/releases/download/Plastic/sanding_marks_still_showing-320_grit_to_refine_plastic_surface-plastic-039.mp4",
+      "manifest": "plastic.json",
+      "result": "commented",
+      "comment_id": "1510710347139451_2276541312924400",
+      "template_idx": 0
     }
   ]
 }
