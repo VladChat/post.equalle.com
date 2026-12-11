@@ -1,8 +1,8 @@
 {
   "version": 1,
   "rotation": {
-    "manifest_index": 3,
-    "last_day": "2026-12-09"
+    "manifest_index": 4,
+    "last_day": "2026-12-11"
   },
   "items": {
     "https://github.com/VladChat/video/releases/download/Drywall/drywall_seams_still_showing-120_grit_for_sanding_joint_compound-drywall-001.mp4": {
@@ -4031,6 +4031,17 @@
       "comment_status": "commented",
       "comment_id": "1136119959189164_2385320615554967",
       "commented_ts_utc": "2026-12-09T14:21:46Z"
+    },
+    "https://github.com/VladChat/video/releases/download/Plastic/sanding_marks_still_showing-320_grit_to_refine_plastic_surface-plastic-039.mp4": {
+      "video_url": "https://github.com/VladChat/video/releases/download/Plastic/sanding_marks_still_showing-320_grit_to_refine_plastic_surface-plastic-039.mp4",
+      "filename": "sanding_marks_still_showing-320_grit_to_refine_plastic_surface-plastic-039.mp4",
+      "manifest": "plastic.json",
+      "title": "Sanding Marks Still Showing? Refine Plastic With 320 Grit",
+      "description": "If sanding marks are still showing on plastic, 320 grit helps refine the surface and reduce visible scratch lines before coating. Use light pressure, overlap passes, then wipe clean and inspect under light. Sandpaper eQualle",
+      "result": "success",
+      "attempts": 1,
+      "last_ts_utc": "2026-12-11T13:17:03Z",
+      "video_id": "1510710347139451"
     }
   },
   "runs": [
@@ -5787,6 +5798,15 @@
       "manifest": "metal.json",
       "result": "success",
       "video_id": "1136119959189164",
+      "error": null
+    },
+    {
+      "ts_utc": "2026-12-11T13:17:03Z",
+      "video_url": "https://github.com/VladChat/video/releases/download/Plastic/sanding_marks_still_showing-320_grit_to_refine_plastic_surface-plastic-039.mp4",
+      "filename": "sanding_marks_still_showing-320_grit_to_refine_plastic_surface-plastic-039.mp4",
+      "manifest": "plastic.json",
+      "result": "success",
+      "video_id": "1510710347139451",
       "error": null
     }
   ],
