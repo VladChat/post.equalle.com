@@ -2082,12 +2082,13 @@
       "verify_after_ts": 1789406917.047456
     },
     "RVPuMoChVjM": {
-      "comment_status": "commented_unverified",
+      "comment_status": "commented",
       "comment_id": "UgwUvBx9yRBN2ozdGbd4AaABAg",
       "comment_text": "Quick check: if it still feels scratchy after this, drop one grit lower for a short blend, then return to this to refine. Want a simple grit ladder for your project?",
       "comment_attempts": 1,
       "commented_ts": "2026-09-15T15:35:52Z",
-      "verify_after_ts": 1789488352.5764406
+      "verify_after_ts": 1789488352.5764406,
+      "comment_verified_ts": "2026-12-12T11:24:53Z"
     },
     "gTTnPdJsBdI": {
       "comment_status": "commented",
