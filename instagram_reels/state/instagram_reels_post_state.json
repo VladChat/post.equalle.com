@@ -6523,7 +6523,17 @@
         "id": "18139993954741317",
         "status": "Finished: Media has been uploaded and it is ready to be published.",
         "status_code": "FINISHED"
-      }
+      },
+      "comment_plan": {
+        "decision": "comment",
+        "template_idx": 19
+      },
+      "comment_attempts": 1,
+      "comment_last_try_ts_utc": "2026-12-12T14:23:23Z",
+      "comment_text": "Before the next coat, clean the surface well so dust doesn’t telegraph through. Do you wipe down between coats?",
+      "comment_status": "commented",
+      "comment_id": "18185359129440518",
+      "commented_ts_utc": "2026-12-12T14:23:24Z"
     }
   },
   "runs": [
@@ -10201,6 +10211,15 @@
       "result": "commented",
       "comment_id": "18152324959574798",
       "template_idx": 6
+    },
+    {
+      "ts_utc": "2026-12-12T14:23:24Z",
+      "media_id": "18007302353808607",
+      "video_url": "https://github.com/VladChat/video/releases/download/wood/Sanding_Takes_Too_Many_Passes-100to150to180_Grit_Sanding_Steps-wood-040.mp4",
+      "manifest": "wood.json",
+      "result": "commented",
+      "comment_id": "18185359129440518",
+      "template_idx": 19
     }
   ]
 }
