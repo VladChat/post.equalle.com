@@ -4062,7 +4062,17 @@
       "result": "success",
       "attempts": 1,
       "last_ts_utc": "2026-12-14T13:19:05Z",
-      "video_id": "4603386376616177"
+      "video_id": "4603386376616177",
+      "comment_plan": {
+        "decision": "comment",
+        "template_idx": 2
+      },
+      "comment_attempts": 1,
+      "comment_last_try_ts_utc": "2026-12-14T13:58:55Z",
+      "comment_text": "Keep the block flat so you don’t dig grooves at the edges. Are you using a sanding block or hand-only?",
+      "comment_status": "commented",
+      "comment_id": "4603386376616177_1495050429402518",
+      "commented_ts_utc": "2026-12-14T13:59:00Z"
     }
   },
   "runs": [
@@ -7442,6 +7452,15 @@
       "result": "commented",
       "comment_id": "1510710347139451_2276541312924400",
       "template_idx": 0
+    },
+    {
+      "ts_utc": "2026-12-14T13:59:00Z",
+      "video_id": "4603386376616177",
+      "video_url": "https://github.com/VladChat/video/releases/download/Drywall/uneven_texture_after_repair-180_grit_for_blending_drywall_surface-drywall-041.mp4",
+      "manifest": "drywall.json",
+      "result": "commented",
+      "comment_id": "4603386376616177_1495050429402518",
+      "template_idx": 2
     }
   ]
 }
