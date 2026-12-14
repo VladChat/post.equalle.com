@@ -1,8 +1,8 @@
 {
   "version": 1,
   "rotation": {
-    "manifest_index": 4,
-    "last_day": "2026-12-11"
+    "manifest_index": 0,
+    "last_day": "2026-12-14"
   },
   "items": {
     "https://github.com/VladChat/video/releases/download/Drywall/drywall_seams_still_showing-120_grit_for_sanding_joint_compound-drywall-001.mp4": {
@@ -4052,6 +4052,17 @@
       "comment_status": "commented",
       "comment_id": "1510710347139451_2276541312924400",
       "commented_ts_utc": "2026-12-11T13:44:15Z"
+    },
+    "https://github.com/VladChat/video/releases/download/Drywall/uneven_texture_after_repair-180_grit_for_blending_drywall_surface-drywall-041.mp4": {
+      "video_url": "https://github.com/VladChat/video/releases/download/Drywall/uneven_texture_after_repair-180_grit_for_blending_drywall_surface-drywall-041.mp4",
+      "filename": "uneven_texture_after_repair-180_grit_for_blending_drywall_surface-drywall-041.mp4",
+      "manifest": "drywall.json",
+      "title": "Uneven Texture After a Repair? Blend Drywall Surface With 180 Grit",
+      "description": "If a repaired area feels uneven, sand lightly with 180 grit to blend the texture into the surrounding wall before final prep. Sandpaper eQualle",
+      "result": "success",
+      "attempts": 1,
+      "last_ts_utc": "2026-12-14T13:19:05Z",
+      "video_id": "4603386376616177"
     }
   },
   "runs": [
@@ -5817,6 +5828,15 @@
       "manifest": "plastic.json",
       "result": "success",
       "video_id": "1510710347139451",
+      "error": null
+    },
+    {
+      "ts_utc": "2026-12-14T13:19:05Z",
+      "video_url": "https://github.com/VladChat/video/releases/download/Drywall/uneven_texture_after_repair-180_grit_for_blending_drywall_surface-drywall-041.mp4",
+      "filename": "uneven_texture_after_repair-180_grit_for_blending_drywall_surface-drywall-041.mp4",
+      "manifest": "drywall.json",
+      "result": "success",
+      "video_id": "4603386376616177",
       "error": null
     }
   ],
