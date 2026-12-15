@@ -6557,7 +6557,17 @@
         "id": "18140236303741317",
         "status": "Finished: Media has been uploaded and it is ready to be published.",
         "status_code": "FINISHED"
-      }
+      },
+      "comment_plan": {
+        "decision": "comment",
+        "template_idx": 9
+      },
+      "comment_attempts": 1,
+      "comment_last_try_ts_utc": "2026-12-15T14:21:33Z",
+      "comment_text": "For corners/edges, ease up and let the abrasive do the work. Are edges the hardest part for you too?",
+      "comment_status": "commented",
+      "comment_id": "18004575042107522",
+      "commented_ts_utc": "2026-12-15T14:21:35Z"
     }
   },
   "runs": [
@@ -10255,6 +10265,15 @@
       "result": "commented",
       "comment_id": "18185359129440518",
       "template_idx": 19
+    },
+    {
+      "ts_utc": "2026-12-15T14:21:35Z",
+      "media_id": "18139410298831156",
+      "video_url": "https://github.com/VladChat/video/releases/download/Wet/headlights_still_dull_after_sanding-3000_grit_wet_sanding_before_polish-wet-040.mp4",
+      "manifest": "wet.json",
+      "result": "commented",
+      "comment_id": "18004575042107522",
+      "template_idx": 9
     }
   ]
 }
