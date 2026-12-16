@@ -4083,7 +4083,17 @@
       "result": "success",
       "attempts": 1,
       "last_ts_utc": "2026-12-16T13:13:21Z",
-      "video_id": "2334258500639812"
+      "video_id": "2334258500639812",
+      "comment_plan": {
+        "decision": "comment",
+        "template_idx": 15
+      },
+      "comment_attempts": 1,
+      "comment_last_try_ts_utc": "2026-12-16T13:52:31Z",
+      "comment_text": "A quick mist/wipe (for wet sanding) can show high spots fast. Are you using water or a lubricant?",
+      "comment_status": "commented",
+      "comment_id": "2334258500639812_1200425125887767",
+      "commented_ts_utc": "2026-12-16T13:52:36Z"
     }
   },
   "runs": [
@@ -7481,6 +7491,15 @@
       "result": "commented",
       "comment_id": "4603386376616177_1495050429402518",
       "template_idx": 2
+    },
+    {
+      "ts_utc": "2026-12-16T13:52:36Z",
+      "video_id": "2334258500639812",
+      "video_url": "https://github.com/VladChat/video/releases/download/wood/Sanding_Takes_Too_Many_Passes-100to150to180_Grit_Sanding_Steps-wood-040.mp4",
+      "manifest": "wood.json",
+      "result": "commented",
+      "comment_id": "2334258500639812_1200425125887767",
+      "template_idx": 15
     }
   ]
 }
