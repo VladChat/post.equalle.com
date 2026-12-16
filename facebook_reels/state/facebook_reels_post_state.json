@@ -1,8 +1,8 @@
 {
   "version": 1,
   "rotation": {
-    "manifest_index": 0,
-    "last_day": "2026-12-14"
+    "manifest_index": 1,
+    "last_day": "2026-12-16"
   },
   "items": {
     "https://github.com/VladChat/video/releases/download/Drywall/drywall_seams_still_showing-120_grit_for_sanding_joint_compound-drywall-001.mp4": {
@@ -4073,6 +4073,17 @@
       "comment_status": "commented",
       "comment_id": "4603386376616177_1495050429402518",
       "commented_ts_utc": "2026-12-14T13:59:00Z"
+    },
+    "https://github.com/VladChat/video/releases/download/wood/Sanding_Takes_Too_Many_Passes-100to150to180_Grit_Sanding_Steps-wood-040.mp4": {
+      "video_url": "https://github.com/VladChat/video/releases/download/wood/Sanding_Takes_Too_Many_Passes-100to150to180_Grit_Sanding_Steps-wood-040.mp4",
+      "filename": "Sanding_Takes_Too_Many_Passes-100to150to180_Grit_Sanding_Steps-wood-040.mp4",
+      "manifest": "wood.json",
+      "title": "Sanding Takes Too Many Passes: 100–150–180 Grit Sanding Steps",
+      "description": "Sanding Takes Too Many Passes? Use 100–150–180 grit for sanding steps. Fix common wood prep issues before paint or primer so the finish lays down smooth. Sand with the grain, check your scratch pattern in good light, and clean dust before coating. Wet or dry use. — eQualle",
+      "result": "success",
+      "attempts": 1,
+      "last_ts_utc": "2026-12-16T13:13:21Z",
+      "video_id": "2334258500639812"
     }
   },
   "runs": [
@@ -5847,6 +5858,15 @@
       "manifest": "drywall.json",
       "result": "success",
       "video_id": "4603386376616177",
+      "error": null
+    },
+    {
+      "ts_utc": "2026-12-16T13:13:21Z",
+      "video_url": "https://github.com/VladChat/video/releases/download/wood/Sanding_Takes_Too_Many_Passes-100to150to180_Grit_Sanding_Steps-wood-040.mp4",
+      "filename": "Sanding_Takes_Too_Many_Passes-100to150to180_Grit_Sanding_Steps-wood-040.mp4",
+      "manifest": "wood.json",
+      "result": "success",
+      "video_id": "2334258500639812",
       "error": null
     }
   ],
