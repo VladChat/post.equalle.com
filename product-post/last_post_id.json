@@ -1,13 +1,14 @@
 {
-  "post_id": "325670187920349_1633451658796314",
+  "post_id": "325670187920349_1635603621914451",
   "product": {
     "source": "equalle",
-    "url": "https://equalle.com/products/1500-grit-sandpaper-sheets-10-pack-9x11-in-wet-or-dry-use",
-    "grit": 1500,
+    "url": "https://equalle.com/products/2000-grit-sandpaper-sheets-10-pack-9x11-in-wet-or-dry-use",
+    "grit": 2000,
     "pack": 10,
-    "anchor": "1500 Grit (Ultra-Fine)",
-    "grit_description": "Refining grit that bridges polishing and buffing\u2014perfect for restoring a subtle satin or semi-gloss look on painted finishes.",
+    "anchor": "2000 Grit (Ultra-Fine)",
+    "grit_description": "Precision polishing grit designed to remove haze and restore clarity to clear coats and high-gloss automotive paint.",
     "contexts": [
+      "auto",
       "polishing"
     ]
   }
