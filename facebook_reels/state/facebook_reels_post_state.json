@@ -1684,7 +1684,17 @@
       "result": "success",
       "attempts": 1,
       "last_ts_utc": "2026-03-23T14:19:47Z",
-      "video_id": "1430510408162543"
+      "video_id": "1430510408162543",
+      "comment_plan": {
+        "decision": "comment",
+        "template_idx": 16
+      },
+      "comment_attempts": 1,
+      "comment_last_try_ts_utc": "2026-12-18T13:31:53Z",
+      "comment_text": "If scratches stand out after paint/primer, it usually means the previous grit marks weren’t fully blended. What grit are you finishing with?",
+      "comment_status": "commented",
+      "comment_id": "1430510408162543_1686784992902509",
+      "commented_ts_utc": "2026-12-18T13:31:56Z"
     },
     "https://github.com/VladChat/video/releases/download/wood/Light_Runs_Starting_to_Form-320_Grit_for_Leveling_Paint_Runs-wood-017.mp4": {
       "video_url": "https://github.com/VladChat/video/releases/download/wood/Light_Runs_Starting_to_Form-320_Grit_for_Leveling_Paint_Runs-wood-017.mp4",
@@ -7500,6 +7510,15 @@
       "result": "commented",
       "comment_id": "2334258500639812_1200425125887767",
       "template_idx": 15
+    },
+    {
+      "ts_utc": "2026-12-18T13:31:56Z",
+      "video_id": "1430510408162543",
+      "video_url": "https://github.com/VladChat/video/releases/download/Drywall/joint_lines_still_visible-150_grit_for_final_drywall_prep-drywall-018.mp4",
+      "manifest": "drywall.json",
+      "result": "commented",
+      "comment_id": "1430510408162543_1686784992902509",
+      "template_idx": 16
     }
   ]
 }
