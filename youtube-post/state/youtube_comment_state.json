@@ -2034,12 +2034,13 @@
       "verify_after_ts": 1788882011.3713527
     },
     "Eyl7_pgT5Z8": {
-      "comment_status": "commented_unverified",
+      "comment_status": "commented",
       "comment_id": "UgwdDQ802Ht9XgVVsdx4AaABAg",
       "comment_text": "If you see pigtails or swirl marks, reduce pressure and change direction—then finish with straight, consistent passes. Are you sanding by hand or with a sander?",
       "comment_attempts": 1,
       "commented_ts": "2026-09-09T15:09:25Z",
-      "verify_after_ts": 1788968365.1573818
+      "verify_after_ts": 1788968365.1573818,
+      "comment_verified_ts": "2026-12-18T11:24:36Z"
     },
     "kQz3QTHQfVo": {
       "comment_status": "commented",
