@@ -6622,7 +6622,17 @@
         "id": "18140548801741317",
         "status": "Finished: Media has been uploaded and it is ready to be published.",
         "status_code": "FINISHED"
-      }
+      },
+      "comment_plan": {
+        "decision": "comment",
+        "template_idx": 2
+      },
+      "comment_attempts": 1,
+      "comment_last_try_ts_utc": "2026-12-19T14:11:59Z",
+      "comment_text": "Keep the block flat so you don’t dig grooves at the edges. Are you using a sanding block or hand-only?",
+      "comment_status": "commented",
+      "comment_id": "18145300501617666",
+      "commented_ts_utc": "2026-12-19T14:12:01Z"
     }
   },
   "runs": [
@@ -10351,6 +10361,15 @@
       "result": "commented",
       "comment_id": "18004575042107522",
       "template_idx": 9
+    },
+    {
+      "ts_utc": "2026-12-19T14:12:01Z",
+      "media_id": "17924553405457648",
+      "video_url": "https://github.com/VladChat/video/releases/download/Plastic/sanding_marks_still_showing-320_grit_to_refine_plastic_surface-plastic-039.mp4",
+      "manifest": "plastic.json",
+      "result": "commented",
+      "comment_id": "18145300501617666",
+      "template_idx": 2
     }
   ]
 }
