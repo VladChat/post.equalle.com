@@ -1,8 +1,8 @@
 {
   "version": 1,
   "rotation": {
-    "manifest_index": 3,
-    "last_day": "2026-12-17"
+    "manifest_index": 4,
+    "last_day": "2026-12-19"
   },
   "items": {
     "https://github.com/VladChat/video/releases/download/wood/Paint_Peeling_on_Wood-180_Grit_for_Wood_Paint_Prep-wood-001.mp4": {
@@ -6599,6 +6599,30 @@
       "comment_status": "skipped",
       "comment_skipped_ts_utc": "2026-12-17T13:51:05Z",
       "comment_skipped_reason": "policy_10pct_skip"
+    },
+    "https://github.com/VladChat/video/releases/download/Plastic/sanding_marks_still_showing-320_grit_to_refine_plastic_surface-plastic-039.mp4": {
+      "video_url": "https://github.com/VladChat/video/releases/download/Plastic/sanding_marks_still_showing-320_grit_to_refine_plastic_surface-plastic-039.mp4",
+      "filename": "sanding_marks_still_showing-320_grit_to_refine_plastic_surface-plastic-039.mp4",
+      "manifest": "plastic.json",
+      "title": "Sanding Marks Still Showing? Refine Plastic With 320 Grit",
+      "description": "If sanding marks are still showing on plastic, 320 grit helps refine the surface and reduce visible scratch lines before coating. Use light pressure, overlap passes, then wipe clean and inspect under light. Sandpaper eQualle",
+      "caption": "Sanding Marks Still Showing? Refine Plastic With 320 Grit\n\nIf sanding marks are still showing on plastic, 320 grit helps refine the surface and reduce visible scratch lines before coating. Use light pressure, overlap passes, then wipe clean and inspect under light. Sandpaper eQualle",
+      "result": "success",
+      "attempts": 1,
+      "last_ts_utc": "2026-12-19T13:10:45Z",
+      "mode": "binary",
+      "container_id": "18140548801741317",
+      "media_id": "17924553405457648",
+      "upload_url_used": "https://rupload.facebook.com/ig-api-upload/v27.0/18140548801741317",
+      "upload_resp": {
+        "success": true,
+        "message": "Upload Successful."
+      },
+      "container_status_last": {
+        "id": "18140548801741317",
+        "status": "Finished: Media has been uploaded and it is ready to be published.",
+        "status_code": "FINISHED"
+      }
     }
   },
   "runs": [
@@ -8756,6 +8780,17 @@
       "filename": "paint_not_sticking_to_metal-180_grit_for_proper_metal_prep-metal-039.mp4",
       "container_id": "18140396164741317",
       "media_id": "18157013764518138",
+      "error": null
+    },
+    {
+      "ts_utc": "2026-12-19T13:10:45Z",
+      "result": "success",
+      "mode": "binary",
+      "manifest": "plastic.json",
+      "video_url": "https://github.com/VladChat/video/releases/download/Plastic/sanding_marks_still_showing-320_grit_to_refine_plastic_surface-plastic-039.mp4",
+      "filename": "sanding_marks_still_showing-320_grit_to_refine_plastic_surface-plastic-039.mp4",
+      "container_id": "18140548801741317",
+      "media_id": "17924553405457648",
       "error": null
     }
   ],
