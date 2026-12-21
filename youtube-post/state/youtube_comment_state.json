@@ -2010,12 +2010,13 @@
       "verify_after_ts": 1788618232.8103673
     },
     "Y98eYl4_xlE": {
-      "comment_status": "commented_unverified",
+      "comment_status": "commented",
       "comment_id": "UgxPxyaxjIxk0MCHUKd4AaABAg",
       "comment_text": "If you’re jumping grits, don’t skip too far—blend one step at a time so previous scratches don’t telegraph through primer or paint. What grit did you start with?",
       "comment_attempts": 1,
       "commented_ts": "2026-09-06T14:14:04Z",
-      "verify_after_ts": 1788705844.3704703
+      "verify_after_ts": 1788705844.3704703,
+      "comment_verified_ts": "2026-12-21T11:24:35Z"
     },
     "5Fo5oyX_N3Y": {
       "comment_status": "commented",
