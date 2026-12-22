@@ -1,8 +1,8 @@
 {
   "version": 1,
   "rotation": {
-    "manifest_index": 4,
-    "last_day": "2026-12-19"
+    "manifest_index": 0,
+    "last_day": "2026-12-22"
   },
   "items": {
     "https://github.com/VladChat/video/releases/download/wood/Paint_Peeling_on_Wood-180_Grit_for_Wood_Paint_Prep-wood-001.mp4": {
@@ -6633,6 +6633,30 @@
       "comment_status": "commented",
       "comment_id": "18145300501617666",
       "commented_ts_utc": "2026-12-19T14:12:01Z"
+    },
+    "https://github.com/VladChat/video/releases/download/Drywall/drywall_patch_looks_bumpy-150_grit_for_leveling_patch_area-drywall-040.mp4": {
+      "video_url": "https://github.com/VladChat/video/releases/download/Drywall/drywall_patch_looks_bumpy-150_grit_for_leveling_patch_area-drywall-040.mp4",
+      "filename": "drywall_patch_looks_bumpy-150_grit_for_leveling_patch_area-drywall-040.mp4",
+      "manifest": "drywall.json",
+      "title": "Drywall Patch Looks Bumpy? Level the Patch Area With 150 Grit",
+      "description": "If a patch looks bumpy, sand lightly with 150 grit to level high spots and feather the edges before primer and paint. Sandpaper eQualle",
+      "caption": "Drywall Patch Looks Bumpy? Level the Patch Area With 150 Grit\n\nIf a patch looks bumpy, sand lightly with 150 grit to level high spots and feather the edges before primer and paint. Sandpaper eQualle",
+      "result": "success",
+      "attempts": 1,
+      "last_ts_utc": "2026-12-22T13:12:51Z",
+      "mode": "binary",
+      "container_id": "18140818531741317",
+      "media_id": "18187597441427419",
+      "upload_url_used": "https://rupload.facebook.com/ig-api-upload/v27.0/18140818531741317",
+      "upload_resp": {
+        "success": true,
+        "message": "Upload Successful."
+      },
+      "container_status_last": {
+        "id": "18140818531741317",
+        "status": "Finished: Media has been uploaded and it is ready to be published.",
+        "status_code": "FINISHED"
+      }
     }
   },
   "runs": [
@@ -8801,6 +8825,17 @@
       "filename": "sanding_marks_still_showing-320_grit_to_refine_plastic_surface-plastic-039.mp4",
       "container_id": "18140548801741317",
       "media_id": "17924553405457648",
+      "error": null
+    },
+    {
+      "ts_utc": "2026-12-22T13:12:51Z",
+      "result": "success",
+      "mode": "binary",
+      "manifest": "drywall.json",
+      "video_url": "https://github.com/VladChat/video/releases/download/Drywall/drywall_patch_looks_bumpy-150_grit_for_leveling_patch_area-drywall-040.mp4",
+      "filename": "drywall_patch_looks_bumpy-150_grit_for_leveling_patch_area-drywall-040.mp4",
+      "container_id": "18140818531741317",
+      "media_id": "18187597441427419",
       "error": null
     }
   ],
