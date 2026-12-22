@@ -6656,7 +6656,17 @@
         "id": "18140818531741317",
         "status": "Finished: Media has been uploaded and it is ready to be published.",
         "status_code": "FINISHED"
-      }
+      },
+      "comment_plan": {
+        "decision": "comment",
+        "template_idx": 5
+      },
+      "comment_attempts": 1,
+      "comment_last_try_ts_utc": "2026-12-22T13:42:58Z",
+      "comment_text": "After sanding, wipe dust and check under a bright light from the side. Do the lines disappear evenly?",
+      "comment_status": "commented",
+      "comment_id": "17961559527317848",
+      "commented_ts_utc": "2026-12-22T13:43:02Z"
     }
   },
   "runs": [
@@ -10405,6 +10415,15 @@
       "result": "commented",
       "comment_id": "18145300501617666",
       "template_idx": 2
+    },
+    {
+      "ts_utc": "2026-12-22T13:43:02Z",
+      "media_id": "18187597441427419",
+      "video_url": "https://github.com/VladChat/video/releases/download/Drywall/drywall_patch_looks_bumpy-150_grit_for_leveling_patch_area-drywall-040.mp4",
+      "manifest": "drywall.json",
+      "result": "commented",
+      "comment_id": "17961559527317848",
+      "template_idx": 5
     }
   ]
 }
