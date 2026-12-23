@@ -4124,7 +4124,17 @@
       "result": "success",
       "attempts": 1,
       "last_ts_utc": "2026-12-23T13:13:21Z",
-      "video_id": "2232445744063629"
+      "video_id": "2232445744063629",
+      "comment_plan": {
+        "decision": "comment",
+        "template_idx": 18
+      },
+      "comment_attempts": 1,
+      "comment_last_try_ts_utc": "2026-12-23T14:30:36Z",
+      "comment_text": "If you’re getting pigtails or random deep lines, the paper may be loaded or folded. Are you using fresh sheets?",
+      "comment_status": "commented",
+      "comment_id": "2232445744063629_1532808905367544",
+      "commented_ts_utc": "2026-12-23T14:30:43Z"
     }
   },
   "runs": [
@@ -7558,6 +7568,15 @@
       "result": "commented",
       "comment_id": "848656231323463_2000113404758022",
       "template_idx": 15
+    },
+    {
+      "ts_utc": "2026-12-23T14:30:43Z",
+      "video_id": "2232445744063629",
+      "video_url": "https://github.com/VladChat/video/releases/download/Wet/headlights_still_dull_after_sanding-3000_grit_wet_sanding_before_polish-wet-040.mp4",
+      "manifest": "wet.json",
+      "result": "commented",
+      "comment_id": "2232445744063629_1532808905367544",
+      "template_idx": 18
     }
   ]
 }
