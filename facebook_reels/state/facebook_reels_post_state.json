@@ -1,8 +1,8 @@
 {
   "version": 1,
   "rotation": {
-    "manifest_index": 1,
-    "last_day": "2026-12-16"
+    "manifest_index": 2,
+    "last_day": "2026-12-23"
   },
   "items": {
     "https://github.com/VladChat/video/releases/download/Drywall/drywall_seams_still_showing-120_grit_for_sanding_joint_compound-drywall-001.mp4": {
@@ -4114,6 +4114,17 @@
       "comment_status": "commented",
       "comment_id": "2334258500639812_1200425125887767",
       "commented_ts_utc": "2026-12-16T13:52:36Z"
+    },
+    "https://github.com/VladChat/video/releases/download/Wet/headlights_still_dull_after_sanding-3000_grit_wet_sanding_before_polish-wet-040.mp4": {
+      "video_url": "https://github.com/VladChat/video/releases/download/Wet/headlights_still_dull_after_sanding-3000_grit_wet_sanding_before_polish-wet-040.mp4",
+      "filename": "headlights_still_dull_after_sanding-3000_grit_wet_sanding_before_polish-wet-040.mp4",
+      "manifest": "wet.json",
+      "title": "Headlights Still Dull? 3000 Grit Wet Sand Before Polishing",
+      "description": "Headlights still dull after sanding? Wet sand with 3000 grit to refine the lens and reduce fine haze before polishing. Keep the lens wet, use light pressure, sand in even passes, wipe often, and inspect under good light. Wet or dry use. — eQualle",
+      "result": "success",
+      "attempts": 1,
+      "last_ts_utc": "2026-12-23T13:13:21Z",
+      "video_id": "2232445744063629"
     }
   },
   "runs": [
@@ -5897,6 +5908,15 @@
       "manifest": "wood.json",
       "result": "success",
       "video_id": "2334258500639812",
+      "error": null
+    },
+    {
+      "ts_utc": "2026-12-23T13:13:21Z",
+      "video_url": "https://github.com/VladChat/video/releases/download/Wet/headlights_still_dull_after_sanding-3000_grit_wet_sanding_before_polish-wet-040.mp4",
+      "filename": "headlights_still_dull_after_sanding-3000_grit_wet_sanding_before_polish-wet-040.mp4",
+      "manifest": "wet.json",
+      "result": "success",
+      "video_id": "2232445744063629",
       "error": null
     }
   ],
