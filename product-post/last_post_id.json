@@ -1,15 +1,14 @@
 {
-  "post_id": "325670187920349_1641092944698852",
+  "post_id": "325670187920349_1643163481158465",
   "product": {
     "source": "equalle",
-    "url": "https://equalle.com/products/sandpaper-9-x-11-grit-3000-10-sheets",
-    "grit": 3000,
-    "pack": 10,
-    "anchor": "3000 Grit (Ultra-Fine)",
-    "grit_description": "Final-stage abrasive for mirror-like reflection on paint, metal, or resin\u2014used in professional detailing and fine restoration.",
+    "url": "https://equalle.com/products/sandpaper-25-sheets-grit-60",
+    "grit": 60,
+    "pack": 25,
+    "anchor": "60 Grit (Coarse)",
+    "grit_description": "Extra-coarse Silicon Carbide abrasive for rapid stock removal and reshaping. Excels at stripping paint, smoothing rough lumber, or eliminating heavy rust on metal surfaces.",
     "contexts": [
-      "auto",
-      "polishing"
+      "metal"
     ]
   }
 }
