@@ -6724,7 +6724,17 @@
         "id": "18141187102741317",
         "status": "Finished: Media has been uploaded and it is ready to be published.",
         "status_code": "FINISHED"
-      }
+      },
+      "comment_plan": {
+        "decision": "comment",
+        "template_idx": 15
+      },
+      "comment_attempts": 1,
+      "comment_last_try_ts_utc": "2026-12-26T14:19:50Z",
+      "comment_text": "A quick mist/wipe (for wet sanding) can show high spots fast. Are you using water or a lubricant?",
+      "comment_status": "commented",
+      "comment_id": "18121224350119627",
+      "commented_ts_utc": "2026-12-26T14:19:53Z"
     }
   },
   "runs": [
@@ -10513,6 +10523,15 @@
       "result": "commented",
       "comment_id": "17949915633369989",
       "template_idx": 3
+    },
+    {
+      "ts_utc": "2026-12-26T14:19:53Z",
+      "media_id": "17883627279634364",
+      "video_url": "https://github.com/VladChat/video/releases/download/Wet/scratches_on_plastic_surface-1000_grit_wet_sanding_plastic-wet-041.mp4",
+      "manifest": "wet.json",
+      "result": "commented",
+      "comment_id": "18121224350119627",
+      "template_idx": 15
     }
   ]
 }
