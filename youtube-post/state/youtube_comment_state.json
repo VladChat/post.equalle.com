@@ -1970,12 +1970,13 @@
       "verify_after_ts": 1788201110.3960366
     },
     "k_QgqT8Y8Us": {
-      "comment_status": "commented_unverified",
+      "comment_status": "commented",
       "comment_id": "UgwPMvQIluYCAAEsBbl4AaABAg",
       "comment_text": "Keep the sanding block flat so you don’t dig grooves at the edges—especially on corners and seams. Are you using a block, a pad, or hand-only?",
       "comment_attempts": 1,
       "commented_ts": "2026-09-01T15:28:42Z",
-      "verify_after_ts": 1788278322.0464053
+      "verify_after_ts": 1788278322.0464053,
+      "comment_verified_ts": "2026-12-26T11:23:27Z"
     },
     "_5pSMnj-gE0": {
       "comment_status": "commented",
