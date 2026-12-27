@@ -1,8 +1,8 @@
 {
   "version": 1,
   "rotation": {
-    "manifest_index": 4,
-    "last_day": "2026-12-23"
+    "manifest_index": 0,
+    "last_day": "2026-12-27"
   },
   "items": {
     "https://github.com/VladChat/video/releases/download/Drywall/drywall_seams_still_showing-120_grit_for_sanding_joint_compound-drywall-001.mp4": {
@@ -2734,6 +2734,20 @@
       "pin_id": "839428818094210075",
       "media_id": "4146851801859858688",
       "cover_image_url": "https://i.pinimg.com/1200x/ea/1a/df/ea1adf4c0e4f10d9116b06e5b01c62cf.jpg"
+    },
+    "https://github.com/VladChat/video/releases/download/Drywall/drywall_patch_looks_bumpy-150_grit_for_leveling_patch_area-drywall-040.mp4": {
+      "video_url": "https://github.com/VladChat/video/releases/download/Drywall/drywall_patch_looks_bumpy-150_grit_for_leveling_patch_area-drywall-040.mp4",
+      "filename": "drywall_patch_looks_bumpy-150_grit_for_leveling_patch_area-drywall-040.mp4",
+      "manifest": "drywall.json",
+      "board_id": "839428886736049941",
+      "destination_url": "https://www.amazon.com/gp/product/B07RJZ3C39",
+      "title": "Drywall Patch Looks Bumpy? Level the Patch Area With 150 Grit",
+      "result": "success",
+      "attempts": 1,
+      "last_ts_utc": "2026-12-27T09:23:56+00:00",
+      "pin_id": "839428818094266966",
+      "media_id": "4158446406251442048",
+      "cover_image_url": "https://i.pinimg.com/1200x/4c/32/18/4c32185660e75f75eeb13ee9a0dbb065.jpg"
     }
   },
   "runs": [
@@ -4685,6 +4699,16 @@
       "result": "success",
       "pin_id": "839428818094210075",
       "media_id": "4146851801859858688",
+      "error": null
+    },
+    {
+      "ts_utc": "2026-12-27T09:23:56+00:00",
+      "video_url": "https://github.com/VladChat/video/releases/download/Drywall/drywall_patch_looks_bumpy-150_grit_for_leveling_patch_area-drywall-040.mp4",
+      "filename": "drywall_patch_looks_bumpy-150_grit_for_leveling_patch_area-drywall-040.mp4",
+      "manifest": "drywall.json",
+      "result": "success",
+      "pin_id": "839428818094266966",
+      "media_id": "4158446406251442048",
       "error": null
     }
   ]
