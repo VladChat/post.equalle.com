@@ -4145,7 +4145,17 @@
       "result": "success",
       "attempts": 1,
       "last_ts_utc": "2026-12-28T13:15:11Z",
-      "video_id": "1892958045076631"
+      "video_id": "1892958045076631",
+      "comment_plan": {
+        "decision": "comment",
+        "template_idx": 12
+      },
+      "comment_attempts": 1,
+      "comment_last_try_ts_utc": "2026-12-28T14:14:04Z",
+      "comment_text": "If you’re between coats, a gentle scuff is enough—don’t cut through. What coating are you using?",
+      "comment_status": "commented",
+      "comment_id": "1892958045076631_4590777997807407",
+      "commented_ts_utc": "2026-12-28T14:14:09Z"
     }
   },
   "runs": [
@@ -7597,6 +7607,15 @@
       "result": "commented",
       "comment_id": "2232445744063629_1532808905367544",
       "template_idx": 18
+    },
+    {
+      "ts_utc": "2026-12-28T14:14:09Z",
+      "video_id": "1892958045076631",
+      "video_url": "https://github.com/VladChat/video/releases/download/metal/metal_shows_sanding_marks-150-180_grit_for_metal_surface_refinement-metal-040.mp4",
+      "manifest": "metal.json",
+      "result": "commented",
+      "comment_id": "1892958045076631_4590777997807407",
+      "template_idx": 12
     }
   ]
 }
