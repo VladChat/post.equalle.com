@@ -1954,12 +1954,13 @@
       "verify_after_ts": 1788019802.23472
     },
     "2_aFuc-Yde8": {
-      "comment_status": "commented_unverified",
+      "comment_status": "commented",
       "comment_id": "UgxvBsK7_Ij3dllruHt4AaABAg",
       "comment_text": "If the paper starts loading up, wipe/rinse it and keep going—clean paper cuts more consistently. Does your surface clog fast when sanding?",
       "comment_attempts": 1,
       "commented_ts": "2026-08-30T15:22:05Z",
-      "verify_after_ts": 1788105125.0628414
+      "verify_after_ts": 1788105125.0628414,
+      "comment_verified_ts": "2026-12-28T11:23:42Z"
     },
     "B0eJercXzKg": {
       "comment_status": "commented",
