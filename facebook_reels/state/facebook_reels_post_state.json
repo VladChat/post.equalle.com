@@ -1,8 +1,8 @@
 {
   "version": 1,
   "rotation": {
-    "manifest_index": 2,
-    "last_day": "2026-12-23"
+    "manifest_index": 3,
+    "last_day": "2026-12-28"
   },
   "items": {
     "https://github.com/VladChat/video/releases/download/Drywall/drywall_seams_still_showing-120_grit_for_sanding_joint_compound-drywall-001.mp4": {
@@ -4135,6 +4135,17 @@
       "comment_status": "commented",
       "comment_id": "2232445744063629_1532808905367544",
       "commented_ts_utc": "2026-12-23T14:30:43Z"
+    },
+    "https://github.com/VladChat/video/releases/download/metal/metal_shows_sanding_marks-150-180_grit_for_metal_surface_refinement-metal-040.mp4": {
+      "video_url": "https://github.com/VladChat/video/releases/download/metal/metal_shows_sanding_marks-150-180_grit_for_metal_surface_refinement-metal-040.mp4",
+      "filename": "metal_shows_sanding_marks-150-180_grit_for_metal_surface_refinement-metal-040.mp4",
+      "manifest": "metal.json",
+      "title": "Refine Sanding Marks on Metal With 150–180 Grit",
+      "description": "Metal shows sanding marks after rough prep? Use 150 grit to start refining, then move to 180 grit to smooth the scratch pattern. This helps primer and paint lay down more evenly.",
+      "result": "success",
+      "attempts": 1,
+      "last_ts_utc": "2026-12-28T13:15:11Z",
+      "video_id": "1892958045076631"
     }
   },
   "runs": [
@@ -5927,6 +5938,15 @@
       "manifest": "wet.json",
       "result": "success",
       "video_id": "2232445744063629",
+      "error": null
+    },
+    {
+      "ts_utc": "2026-12-28T13:15:11Z",
+      "video_url": "https://github.com/VladChat/video/releases/download/metal/metal_shows_sanding_marks-150-180_grit_for_metal_surface_refinement-metal-040.mp4",
+      "filename": "metal_shows_sanding_marks-150-180_grit_for_metal_surface_refinement-metal-040.mp4",
+      "manifest": "metal.json",
+      "result": "success",
+      "video_id": "1892958045076631",
       "error": null
     }
   ],
