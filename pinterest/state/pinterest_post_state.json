@@ -1,8 +1,8 @@
 {
   "version": 1,
   "rotation": {
-    "manifest_index": 0,
-    "last_day": "2026-12-27"
+    "manifest_index": 1,
+    "last_day": "2026-12-28"
   },
   "items": {
     "https://github.com/VladChat/video/releases/download/Drywall/drywall_seams_still_showing-120_grit_for_sanding_joint_compound-drywall-001.mp4": {
@@ -2748,6 +2748,20 @@
       "pin_id": "839428818094266966",
       "media_id": "4158446406251442048",
       "cover_image_url": "https://i.pinimg.com/1200x/4c/32/18/4c32185660e75f75eeb13ee9a0dbb065.jpg"
+    },
+    "https://github.com/VladChat/video/releases/download/wood/Stain_Looks_Blotchy-180_Grit_for_Wood_Stain_Prep-wood-041.mp4": {
+      "video_url": "https://github.com/VladChat/video/releases/download/wood/Stain_Looks_Blotchy-180_Grit_for_Wood_Stain_Prep-wood-041.mp4",
+      "filename": "Stain_Looks_Blotchy-180_Grit_for_Wood_Stain_Prep-wood-041.mp4",
+      "manifest": "wood.json",
+      "board_id": "839428886736049939",
+      "destination_url": "https://equalle.com/products/180-grit-sandpaper-sheets-10-pack-9x11-in-wet-or-dry-use",
+      "title": "Stain Looks Blotchy: 180 Grit Wood Stain Prep",
+      "result": "success",
+      "attempts": 1,
+      "last_ts_utc": "2026-12-28T09:29:12+00:00",
+      "pin_id": "839428818094285292",
+      "media_id": "4161353532441989760",
+      "cover_image_url": "https://i.pinimg.com/1200x/9a/3b/c9/9a3bc9307ea68ac68272ed60f019f703.jpg"
     }
   },
   "runs": [
@@ -4709,6 +4723,16 @@
       "result": "success",
       "pin_id": "839428818094266966",
       "media_id": "4158446406251442048",
+      "error": null
+    },
+    {
+      "ts_utc": "2026-12-28T09:29:12+00:00",
+      "video_url": "https://github.com/VladChat/video/releases/download/wood/Stain_Looks_Blotchy-180_Grit_for_Wood_Stain_Prep-wood-041.mp4",
+      "filename": "Stain_Looks_Blotchy-180_Grit_for_Wood_Stain_Prep-wood-041.mp4",
+      "manifest": "wood.json",
+      "result": "success",
+      "pin_id": "839428818094285292",
+      "media_id": "4161353532441989760",
       "error": null
     }
   ]
