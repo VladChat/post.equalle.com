@@ -1,13 +1,14 @@
 {
-  "post_id": "325670187920349_1643163481158465",
+  "post_id": "325670187920349_1649054090569404",
   "product": {
     "source": "equalle",
-    "url": "https://equalle.com/products/sandpaper-25-sheets-grit-60",
-    "grit": 60,
+    "url": "https://equalle.com/products/sandpaper-25-sheets-grit-80",
+    "grit": 80,
     "pack": 25,
-    "anchor": "60 Grit (Coarse)",
-    "grit_description": "Extra-coarse Silicon Carbide abrasive for rapid stock removal and reshaping. Excels at stripping paint, smoothing rough lumber, or eliminating heavy rust on metal surfaces.",
+    "anchor": "80 Grit (Coarse)",
+    "grit_description": "Durable coarse abrasive that evens out irregular surfaces and clears old coatings. Ideal for early sanding stages in woodworking, fiberglass, or metal preparation.",
     "contexts": [
+      "wood",
       "metal"
     ]
   }
