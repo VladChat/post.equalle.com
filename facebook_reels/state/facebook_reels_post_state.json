@@ -1,8 +1,8 @@
 {
   "version": 1,
   "rotation": {
-    "manifest_index": 3,
-    "last_day": "2026-12-28"
+    "manifest_index": 4,
+    "last_day": "2026-12-30"
   },
   "items": {
     "https://github.com/VladChat/video/releases/download/Drywall/drywall_seams_still_showing-120_grit_for_sanding_joint_compound-drywall-001.mp4": {
@@ -4156,6 +4156,17 @@
       "comment_status": "commented",
       "comment_id": "1892958045076631_4590777997807407",
       "commented_ts_utc": "2026-12-28T14:14:09Z"
+    },
+    "https://github.com/VladChat/video/releases/download/Plastic/plastic_looks_scuffed_after_sanding-320_grit_for_smoother_plastic_finish-plastic-040.mp4": {
+      "video_url": "https://github.com/VladChat/video/releases/download/Plastic/plastic_looks_scuffed_after_sanding-320_grit_for_smoother_plastic_finish-plastic-040.mp4",
+      "filename": "plastic_looks_scuffed_after_sanding-320_grit_for_smoother_plastic_finish-plastic-040.mp4",
+      "manifest": "plastic.json",
+      "title": "Plastic Looks Scuffed? Smooth Finish With 320 Grit",
+      "description": "If plastic looks scuffed after sanding, 320 grit helps smooth the scratch pattern for a cleaner finish before paint, clear coat, or epoxy. Sand lightly with even strokes, then wipe clean to inspect. Sandpaper eQualle",
+      "result": "success",
+      "attempts": 1,
+      "last_ts_utc": "2026-12-30T13:12:57Z",
+      "video_id": "1169535125715512"
     }
   },
   "runs": [
@@ -5957,6 +5968,15 @@
       "manifest": "metal.json",
       "result": "success",
       "video_id": "1892958045076631",
+      "error": null
+    },
+    {
+      "ts_utc": "2026-12-30T13:12:57Z",
+      "video_url": "https://github.com/VladChat/video/releases/download/Plastic/plastic_looks_scuffed_after_sanding-320_grit_for_smoother_plastic_finish-plastic-040.mp4",
+      "filename": "plastic_looks_scuffed_after_sanding-320_grit_for_smoother_plastic_finish-plastic-040.mp4",
+      "manifest": "plastic.json",
+      "result": "success",
+      "video_id": "1169535125715512",
       "error": null
     }
   ],
