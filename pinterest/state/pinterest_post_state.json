@@ -1,8 +1,8 @@
 {
   "version": 1,
   "rotation": {
-    "manifest_index": 1,
-    "last_day": "2026-12-28"
+    "manifest_index": 2,
+    "last_day": "2026-12-30"
   },
   "items": {
     "https://github.com/VladChat/video/releases/download/Drywall/drywall_seams_still_showing-120_grit_for_sanding_joint_compound-drywall-001.mp4": {
@@ -2762,6 +2762,20 @@
       "pin_id": "839428818094285292",
       "media_id": "4161353532441989760",
       "cover_image_url": "https://i.pinimg.com/1200x/9a/3b/c9/9a3bc9307ea68ac68272ed60f019f703.jpg"
+    },
+    "https://github.com/VladChat/video/releases/download/Wet/headlights_still_dull_after_sanding-3000_grit_wet_sanding_before_polish-wet-040.mp4": {
+      "video_url": "https://github.com/VladChat/video/releases/download/Wet/headlights_still_dull_after_sanding-3000_grit_wet_sanding_before_polish-wet-040.mp4",
+      "filename": "headlights_still_dull_after_sanding-3000_grit_wet_sanding_before_polish-wet-040.mp4",
+      "manifest": "wet.json",
+      "board_id": "839428886736049945",
+      "destination_url": "https://www.amazon.com/gp/product/B0F9VR1H7L",
+      "title": "Headlights Still Dull? 3000 Grit Wet Sand Before Polishing",
+      "result": "success",
+      "attempts": 1,
+      "last_ts_utc": "2026-12-30T09:27:18+00:00",
+      "pin_id": "839428818094320755",
+      "media_id": "4167147906410597632",
+      "cover_image_url": "https://i.pinimg.com/1200x/3a/22/88/3a2288fe7c2ed15addf77cdd07e23007.jpg"
     }
   },
   "runs": [
@@ -4733,6 +4747,16 @@
       "result": "success",
       "pin_id": "839428818094285292",
       "media_id": "4161353532441989760",
+      "error": null
+    },
+    {
+      "ts_utc": "2026-12-30T09:27:18+00:00",
+      "video_url": "https://github.com/VladChat/video/releases/download/Wet/headlights_still_dull_after_sanding-3000_grit_wet_sanding_before_polish-wet-040.mp4",
+      "filename": "headlights_still_dull_after_sanding-3000_grit_wet_sanding_before_polish-wet-040.mp4",
+      "manifest": "wet.json",
+      "result": "success",
+      "pin_id": "839428818094320755",
+      "media_id": "4167147906410597632",
       "error": null
     }
   ]
