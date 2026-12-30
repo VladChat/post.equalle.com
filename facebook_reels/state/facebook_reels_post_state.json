@@ -4166,7 +4166,17 @@
       "result": "success",
       "attempts": 1,
       "last_ts_utc": "2026-12-30T13:12:57Z",
-      "video_id": "1169535125715512"
+      "video_id": "1169535125715512",
+      "comment_plan": {
+        "decision": "comment",
+        "template_idx": 3
+      },
+      "comment_attempts": 1,
+      "comment_last_try_ts_utc": "2026-12-30T13:42:13Z",
+      "comment_text": "For plastic work, feather the edges first, then refine the center. What part is giving you trouble?",
+      "comment_status": "commented",
+      "comment_id": "1169535125715512_1222288677039804",
+      "commented_ts_utc": "2026-12-30T13:42:18Z"
     }
   },
   "runs": [
@@ -7636,6 +7646,15 @@
       "result": "commented",
       "comment_id": "1892958045076631_4590777997807407",
       "template_idx": 12
+    },
+    {
+      "ts_utc": "2026-12-30T13:42:18Z",
+      "video_id": "1169535125715512",
+      "video_url": "https://github.com/VladChat/video/releases/download/Plastic/plastic_looks_scuffed_after_sanding-320_grit_for_smoother_plastic_finish-plastic-040.mp4",
+      "manifest": "plastic.json",
+      "result": "commented",
+      "comment_id": "1169535125715512_1222288677039804",
+      "template_idx": 3
     }
   ]
 }
