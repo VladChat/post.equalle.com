@@ -1938,12 +1938,13 @@
       "verify_after_ts": 1787866405.0177104
     },
     "S6NZ27XXujg": {
-      "comment_status": "commented_unverified",
+      "comment_status": "commented",
       "comment_id": "UgzQIuRQNrNOr7lk-ct4AaABAg",
       "comment_text": "If the scratch pattern looks uneven, do a few light crosshatch passes and re-check under side light. Are you sanding wet or dry on surface?",
       "comment_attempts": 1,
       "commented_ts": "2026-08-28T21:26:54Z",
-      "verify_after_ts": 1787954214.3759317
+      "verify_after_ts": 1787954214.3759317,
+      "comment_verified_ts": "2026-12-30T11:23:59Z"
     },
     "HKA6GJpHteU": {
       "comment_status": "commented",
