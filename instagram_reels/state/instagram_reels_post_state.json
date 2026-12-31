@@ -6789,7 +6789,17 @@
         "id": "18141583102741317",
         "status": "Finished: Media has been uploaded and it is ready to be published.",
         "status_code": "FINISHED"
-      }
+      },
+      "comment_plan": {
+        "decision": "comment",
+        "template_idx": 11
+      },
+      "comment_attempts": 1,
+      "comment_last_try_ts_utc": "2026-12-31T13:43:13Z",
+      "comment_text": "Keep strokes consistent and overlap your passes. Are you sanding with the grain (wood) or crosshatch (other)?",
+      "comment_status": "commented",
+      "comment_id": "18406012354164988",
+      "commented_ts_utc": "2026-12-31T13:43:14Z"
     }
   },
   "runs": [
@@ -10609,6 +10619,15 @@
       "result": "commented",
       "comment_id": "18121224350119627",
       "template_idx": 15
+    },
+    {
+      "ts_utc": "2026-12-31T13:43:14Z",
+      "media_id": "17999485581072725",
+      "video_url": "https://github.com/VladChat/video/releases/download/Plastic/plastic_looks_scuffed_after_sanding-320_grit_for_smoother_plastic_finish-plastic-040.mp4",
+      "manifest": "plastic.json",
+      "result": "commented",
+      "comment_id": "18406012354164988",
+      "template_idx": 11
     }
   ]
 }
