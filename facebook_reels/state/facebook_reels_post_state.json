@@ -1,8 +1,8 @@
 {
   "version": 1,
   "rotation": {
-    "manifest_index": 4,
-    "last_day": "2026-12-30"
+    "manifest_index": 0,
+    "last_day": "2027-01-01"
   },
   "items": {
     "https://github.com/VladChat/video/releases/download/Drywall/drywall_seams_still_showing-120_grit_for_sanding_joint_compound-drywall-001.mp4": {
@@ -4177,6 +4177,17 @@
       "comment_status": "commented",
       "comment_id": "1169535125715512_1222288677039804",
       "commented_ts_utc": "2026-12-30T13:42:18Z"
+    },
+    "https://github.com/VladChat/video/releases/download/Drywall/wall_surface_not_flat_enough-150_grit_for_correcting_uneven_areas-drywall-042.mp4": {
+      "video_url": "https://github.com/VladChat/video/releases/download/Drywall/wall_surface_not_flat_enough-150_grit_for_correcting_uneven_areas-drywall-042.mp4",
+      "filename": "wall_surface_not_flat_enough-150_grit_for_correcting_uneven_areas-drywall-042.mp4",
+      "manifest": "drywall.json",
+      "title": "Wall Surface Not Flat Enough? Correct Uneven Areas With 150 Grit",
+      "description": "If the surface isn’t flat, sand lightly with 150 grit to reduce minor high areas and blend transitions before primer or paint. Sandpaper eQualle",
+      "result": "success",
+      "attempts": 1,
+      "last_ts_utc": "2027-01-01T13:12:38Z",
+      "video_id": "1178611228029181"
     }
   },
   "runs": [
@@ -5987,6 +5998,15 @@
       "manifest": "plastic.json",
       "result": "success",
       "video_id": "1169535125715512",
+      "error": null
+    },
+    {
+      "ts_utc": "2027-01-01T13:12:38Z",
+      "video_url": "https://github.com/VladChat/video/releases/download/Drywall/wall_surface_not_flat_enough-150_grit_for_correcting_uneven_areas-drywall-042.mp4",
+      "filename": "wall_surface_not_flat_enough-150_grit_for_correcting_uneven_areas-drywall-042.mp4",
+      "manifest": "drywall.json",
+      "result": "success",
+      "video_id": "1178611228029181",
       "error": null
     }
   ],
