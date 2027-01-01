@@ -1,8 +1,8 @@
 {
   "version": 1,
   "rotation": {
-    "manifest_index": 2,
-    "last_day": "2026-12-30"
+    "manifest_index": 3,
+    "last_day": "2027-01-01"
   },
   "items": {
     "https://github.com/VladChat/video/releases/download/Drywall/drywall_seams_still_showing-120_grit_for_sanding_joint_compound-drywall-001.mp4": {
@@ -2776,6 +2776,20 @@
       "pin_id": "839428818094320755",
       "media_id": "4167147906410597632",
       "cover_image_url": "https://i.pinimg.com/1200x/3a/22/88/3a2288fe7c2ed15addf77cdd07e23007.jpg"
+    },
+    "https://github.com/VladChat/video/releases/download/metal/paint_not_sticking_to_metal-180_grit_for_proper_metal_prep-metal-039.mp4": {
+      "video_url": "https://github.com/VladChat/video/releases/download/metal/paint_not_sticking_to_metal-180_grit_for_proper_metal_prep-metal-039.mp4",
+      "filename": "paint_not_sticking_to_metal-180_grit_for_proper_metal_prep-metal-039.mp4",
+      "manifest": "metal.json",
+      "board_id": "839428886736049947",
+      "destination_url": "https://equalle.com/products/180-grit-sandpaper-sheets-10-pack-9x11-in-wet-or-dry-use",
+      "title": "Paint Not Sticking to Metal? Scuff Prep With 180 Grit",
+      "result": "success",
+      "attempts": 1,
+      "last_ts_utc": "2027-01-01T09:25:06+00:00",
+      "pin_id": "839428818094354139",
+      "media_id": "4172944886683400576",
+      "cover_image_url": "https://i.pinimg.com/1200x/fb/ba/c9/fbbac9cee5019299264877d2a73faba3.jpg"
     }
   },
   "runs": [
@@ -4757,6 +4771,16 @@
       "result": "success",
       "pin_id": "839428818094320755",
       "media_id": "4167147906410597632",
+      "error": null
+    },
+    {
+      "ts_utc": "2027-01-01T09:25:06+00:00",
+      "video_url": "https://github.com/VladChat/video/releases/download/metal/paint_not_sticking_to_metal-180_grit_for_proper_metal_prep-metal-039.mp4",
+      "filename": "paint_not_sticking_to_metal-180_grit_for_proper_metal_prep-metal-039.mp4",
+      "manifest": "metal.json",
+      "result": "success",
+      "pin_id": "839428818094354139",
+      "media_id": "4172944886683400576",
       "error": null
     }
   ]
