@@ -4187,7 +4187,17 @@
       "result": "success",
       "attempts": 1,
       "last_ts_utc": "2027-01-01T13:12:38Z",
-      "video_id": "1178611228029181"
+      "video_id": "1178611228029181",
+      "comment_plan": {
+        "decision": "comment",
+        "template_idx": 8
+      },
+      "comment_attempts": 1,
+      "comment_last_try_ts_utc": "2027-01-01T14:18:41Z",
+      "comment_text": "Try a few lighter passes instead of one heavy pass—less chance of gouging. Are you seeing swirl marks?",
+      "comment_status": "commented",
+      "comment_id": "1178611228029181_1716905823550232",
+      "commented_ts_utc": "2027-01-01T14:18:46Z"
     }
   },
   "runs": [
@@ -7675,6 +7685,15 @@
       "result": "commented",
       "comment_id": "1169535125715512_1222288677039804",
       "template_idx": 3
+    },
+    {
+      "ts_utc": "2027-01-01T14:18:46Z",
+      "video_id": "1178611228029181",
+      "video_url": "https://github.com/VladChat/video/releases/download/Drywall/wall_surface_not_flat_enough-150_grit_for_correcting_uneven_areas-drywall-042.mp4",
+      "manifest": "drywall.json",
+      "result": "commented",
+      "comment_id": "1178611228029181_1716905823550232",
+      "template_idx": 8
     }
   ]
 }
