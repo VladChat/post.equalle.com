@@ -1,8 +1,8 @@
 {
   "version": 1,
   "rotation": {
-    "manifest_index": 4,
-    "last_day": "2026-12-31"
+    "manifest_index": 0,
+    "last_day": "2027-01-02"
   },
   "items": {
     "https://github.com/VladChat/video/releases/download/wood/Paint_Peeling_on_Wood-180_Grit_for_Wood_Paint_Prep-wood-001.mp4": {
@@ -6800,6 +6800,30 @@
       "comment_status": "commented",
       "comment_id": "18406012354164988",
       "commented_ts_utc": "2026-12-31T13:43:14Z"
+    },
+    "https://github.com/VladChat/video/releases/download/Drywall/uneven_texture_after_repair-180_grit_for_blending_drywall_surface-drywall-041.mp4": {
+      "video_url": "https://github.com/VladChat/video/releases/download/Drywall/uneven_texture_after_repair-180_grit_for_blending_drywall_surface-drywall-041.mp4",
+      "filename": "uneven_texture_after_repair-180_grit_for_blending_drywall_surface-drywall-041.mp4",
+      "manifest": "drywall.json",
+      "title": "Uneven Texture After a Repair? Blend Drywall Surface With 180 Grit",
+      "description": "If a repaired area feels uneven, sand lightly with 180 grit to blend the texture into the surrounding wall before final prep. Sandpaper eQualle",
+      "caption": "Uneven Texture After a Repair? Blend Drywall Surface With 180 Grit\n\nIf a repaired area feels uneven, sand lightly with 180 grit to blend the texture into the surrounding wall before final prep. Sandpaper eQualle",
+      "result": "success",
+      "attempts": 1,
+      "last_ts_utc": "2027-01-02T13:10:59Z",
+      "mode": "binary",
+      "container_id": "18141786475741317",
+      "media_id": "17975123643209875",
+      "upload_url_used": "https://rupload.facebook.com/ig-api-upload/v27.0/18141786475741317",
+      "upload_resp": {
+        "success": true,
+        "message": "Upload Successful."
+      },
+      "container_status_last": {
+        "id": "18141786475741317",
+        "status": "Finished: Media has been uploaded and it is ready to be published.",
+        "status_code": "FINISHED"
+      }
     }
   },
   "runs": [
@@ -9023,6 +9047,17 @@
       "filename": "plastic_looks_scuffed_after_sanding-320_grit_for_smoother_plastic_finish-plastic-040.mp4",
       "container_id": "18141583102741317",
       "media_id": "17999485581072725",
+      "error": null
+    },
+    {
+      "ts_utc": "2027-01-02T13:10:59Z",
+      "result": "success",
+      "mode": "binary",
+      "manifest": "drywall.json",
+      "video_url": "https://github.com/VladChat/video/releases/download/Drywall/uneven_texture_after_repair-180_grit_for_blending_drywall_surface-drywall-041.mp4",
+      "filename": "uneven_texture_after_repair-180_grit_for_blending_drywall_surface-drywall-041.mp4",
+      "container_id": "18141786475741317",
+      "media_id": "17975123643209875",
       "error": null
     }
   ],
