@@ -1914,12 +1914,13 @@
       "verify_after_ts": 1787573858.7787316
     },
     "dM4j3-sin0Y": {
-      "comment_status": "commented_unverified",
+      "comment_status": "commented",
       "comment_id": "UgwvbcsyZyx3UVqtZuF4AaABAg",
       "comment_text": "Don’t chase one spot too long—blend the area wider and re-check so you don’t create a low spot. Are the edges still visible on your surface?",
       "comment_attempts": 1,
       "commented_ts": "2026-08-25T11:47:53Z",
-      "verify_after_ts": 1787660273.374583
+      "verify_after_ts": 1787660273.374583,
+      "comment_verified_ts": "2027-01-02T11:23:19Z"
     },
     "kJKnmYBDuJ8": {
       "comment_status": "commented",
